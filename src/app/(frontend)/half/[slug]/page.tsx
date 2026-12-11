@@ -32,11 +32,38 @@ const PHOTO: Record<string, string> = {
 
 const getProduct = cache(getHalfProduct)
 
+// 검색 의도가 '공식 가격'인 상품은 제목·설명·첫 단락을 공식 요금 기준으로 쓴다. 값은 공식 안내를 직접 확인한 것만.
+type OfficialRow = { plan: string; web: string; ios: string; note: string }
+const OFFICIAL: Record<
+  string,
+  { title: string; description: string; h1: string; lede: string; rows: OfficialRow[]; source: string; sourceUrl: string; checked: string }
+> = {
+  youtube: {
+    title: '유튜브 프리미엄 가격 2026 — 월 14,900원, 라이트 8,500원 비교',
+    description:
+      '유튜브 프리미엄 가격은 웹·Android 결제 기준 월 14,900원, 프리미엄 라이트 8,500원, 뮤직 프리미엄 11,990원입니다(2026년 12월 확인). 아이폰 앱 결제 차이와 한국에 없는 가족·학생 요금제, 공유 구독 가격까지 정리했습니다.',
+    h1: '유튜브 프리미엄 가격 (2026년 12월)',
+    lede: '한국 유튜브 프리미엄은 웹·Android 결제 기준 월 14,900원입니다. 음악과 Shorts를 빼고 영상 광고만 없애는 프리미엄 라이트는 월 8,500원입니다. 한국에는 가족·학생·연간 요금제가 없습니다.',
+    rows: [
+      { plan: '유튜브 프리미엄', web: '14,900원', ios: '19,500원', note: '모든 동영상 광고 없음 · 백그라운드 재생 · 오프라인 저장 · YouTube Music 포함' },
+      { plan: '프리미엄 라이트', web: '8,500원', ios: '10,900원', note: '대부분의 동영상 광고 없음(음악·Shorts 제외), YouTube Music 미포함' },
+      { plan: '뮤직 프리미엄', web: '11,990원', ios: '앱에서 확인', note: 'YouTube Music 앱만 광고 없음' },
+    ],
+    source: 'YouTube 공식 블로그(한국) 프리미엄 라이트 출시 안내, 아이폰 앱 결제가는 앱스토어 인앱 구입 표시 기준',
+    sourceUrl: 'https://blog.youtube/intl/ko-kr/news-and-events/yt-premium-lite-kr/',
+    checked: '2026년 12월 10일',
+  },
+}
+
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params
   const product = await getProduct(slug)
   if (!product) return {}
   const price = product.monthlyPrice ? `월 ${formatPrice(product.monthlyPrice, 'KRW')}부터` : '최저가'
+  const official = OFFICIAL[product.slug]
+  if (official) {
+    return pageMeta({ title: official.title, description: official.description, path: `/half/${product.slug}` })
+  }
   return pageMeta({
     title: `${product.name} 반값 구독 — 겜스고 ${price}`,
     // Written here rather than taken from the scraped copy, which quotes stale dollar prices.
@@ -114,12 +141,49 @@ export default async function HalfProductPage({ params }: Props) {
             ]}
           />
         }
-        lede={product.summary}
+        lede={OFFICIAL[product.slug]?.lede ?? product.summary}
         photo={PHOTO[product.category]}
-        title={`${product.name} 반값 구독`}
+        title={OFFICIAL[product.slug]?.h1 ?? `${product.name} 반값 구독`}
       />
       <section className="section">
         <div className="frame frame--text">
+          {OFFICIAL[product.slug] ? (
+            <>
+              <h2>{product.name} 공식 요금표</h2>
+              <table className="official-price">
+                <thead>
+                  <tr>
+                    <th>요금제</th>
+                    <th>웹·Android (월)</th>
+                    <th>아이폰 앱 (월)</th>
+                    <th>포함 내용</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {OFFICIAL[product.slug].rows.map((r) => (
+                    <tr key={r.plan}>
+                      <td>{r.plan}</td>
+                      <td>
+                        <strong>{r.web}</strong>
+                      </td>
+                      <td>{r.ios}</td>
+                      <td>{r.note}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+              <p>
+                <small>
+                  {OFFICIAL[product.slug].checked} 확인 · VAT 포함 · 출처:{' '}
+                  <a href={OFFICIAL[product.slug].sourceUrl} rel="noopener" target="_blank">
+                    {OFFICIAL[product.slug].source}
+                  </a>
+                  . 결제 전 공식 페이지에서 최신 요금을 확인하세요.
+                </small>
+              </p>
+              <h2>{product.name} 더 싸게: 공유 구독 가격</h2>
+            </>
+          ) : null}
           <div className="half-price">
             <div>
               <small>겜스고 월 환산가</small>
