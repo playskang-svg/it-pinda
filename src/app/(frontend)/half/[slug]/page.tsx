@@ -45,11 +45,11 @@ const OFFICIAL: Record<
     h1: '유튜브 프리미엄 가격 (2026년 12월)',
     lede: '한국 유튜브 프리미엄은 웹·Android 결제 기준 월 14,900원입니다. 음악과 Shorts를 빼고 영상 광고만 없애는 프리미엄 라이트는 월 8,500원입니다. 한국에는 가족·학생·연간 요금제가 없습니다.',
     rows: [
-      { plan: '유튜브 프리미엄', web: '14,900원', ios: '19,500원', note: '모든 동영상 광고 없음 · 백그라운드 재생 · 오프라인 저장 · YouTube Music 포함' },
-      { plan: '프리미엄 라이트', web: '8,500원', ios: '10,900원', note: '대부분의 동영상 광고 없음(음악·Shorts 제외), YouTube Music 미포함' },
+      { plan: '유튜브 프리미엄', web: '14,900원', ios: '19,500원(참고)', note: '모든 동영상 광고 없음 · 백그라운드 재생 · 오프라인 저장 · YouTube Music 포함' },
+      { plan: '프리미엄 라이트', web: '8,500원', ios: '10,900원(참고)', note: '대부분의 동영상 광고 없음(음악·Shorts 제외), YouTube Music 미포함' },
       { plan: '뮤직 프리미엄', web: '11,990원', ios: '앱에서 확인', note: 'YouTube Music 앱만 광고 없음' },
     ],
-    source: 'YouTube 공식 블로그(한국) 프리미엄 라이트 출시 안내, 아이폰 앱 결제가는 앱스토어 인앱 구입 표시 기준',
+    source: '웹·Android 요금은 YouTube 공식 블로그(한국) 프리미엄 라이트 출시 안내 기준. 아이폰 앱 결제가(참고)는 YouTube 공식 발표가 아니라 이용자 글에 인용된 앱스토어 표시 금액이며 직접 확인하지 못했습니다. 앱스토어 결제 화면에서 다시 확인하세요',
     sourceUrl: 'https://blog.youtube/intl/ko-kr/news-and-events/yt-premium-lite-kr/',
     checked: '2026년 12월 10일',
   },
@@ -155,7 +155,7 @@ export default async function HalfProductPage({ params }: Props) {
                   <tr>
                     <th>요금제</th>
                     <th>웹·Android (월)</th>
-                    <th>아이폰 앱 (월)</th>
+                    <th>아이폰 앱 (월, 참고)</th>
                     <th>포함 내용</th>
                   </tr>
                 </thead>
