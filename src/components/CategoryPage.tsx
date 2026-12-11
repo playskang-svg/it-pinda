@@ -7,13 +7,15 @@ import { ShareBar } from '@/components/ShareBar'
 import { getPlanRows } from '@/lib/data'
 import { getHalfProducts } from '@/lib/half'
 import { getClient, publishedWhere, SITE_URL } from '@/lib/payload'
-import type { Service } from '@/payload-types'
+import type { GamsgoProduct, Service } from '@/payload-types'
+import Link from 'next/link'
 
 export async function CategoryPage({
   slug,
   title,
   lede,
   planCategory,
+  halfCategory: halfOverride,
   photo,
   photoAlt,
 }: {
@@ -21,6 +23,7 @@ export async function CategoryPage({
   title: string
   lede: string
   planCategory?: Service['category']
+  halfCategory?: GamsgoProduct['category']
   photo: string
   photoAlt: string
 }) {
@@ -31,13 +34,13 @@ export async function CategoryPage({
     limit: 1,
   })
   const category = categories.docs[0]
-  const halfCategory = planCategory === 'ai' ? 'ai' : planCategory === 'ott' ? 'ott' : null
+  const halfCategory = halfOverride ?? (planCategory === 'ai' ? 'ai' : planCategory === 'ott' ? 'ott' : null)
   const [posts, rows, half] = await Promise.all([
     category
       ? payload.find({
           collection: 'posts',
           where: { and: [...publishedWhere().and, { category: { equals: category.id } }] },
-          limit: 30,
+          limit: 24,
           depth: 1,
           sort: '-publishedAt',
         })
@@ -79,6 +82,13 @@ export async function CategoryPage({
         <div className="frame">
           <h2>{title} 글 모음</h2>
           <PostList posts={posts?.docs ?? []} />
+          {posts && posts.totalDocs > posts.docs.length ? (
+            <p>
+              <Link className="text-link" href={`/posts?category=${slug}`}>
+                {title} 글 {posts.totalDocs}개 모두 보기
+              </Link>
+            </p>
+          ) : null}
           <ShareBar card title={title} url={`${SITE_URL}/${slug}`} />
         </div>
       </section>

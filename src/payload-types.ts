@@ -188,6 +188,10 @@ export interface Post {
    * 고르면 본문 앞에 해당 서비스의 공식 요금표가 들어갑니다.
    */
   relatedServices?: (number | Service)[] | null;
+  /**
+   * 고르면 글의 할인 버튼이 이 상품으로 연결되고, 상품 페이지에 이 글이 뜩니다.
+   */
+  gamsgoProducts?: (number | GamsgoProduct)[] | null;
   relatedPosts?: (number | Post)[] | null;
   sources?:
     | {
@@ -240,6 +244,69 @@ export interface Service {
   category: 'ai' | 'ott' | 'vpn' | 'hosting' | 'software';
   officialUrl: string;
   cancelUrl?: string | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * 겜스고 공유 구독 상품입니다. 가격은 겜스고 목록의 월 환산가이며 확인일을 함께 적습니다.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "gamsgo-products".
+ */
+export interface GamsgoProduct {
+  id: number;
+  name: string;
+  /**
+   * 사이트 안 주소 /half/주소
+   */
+  slug: string;
+  category: 'ai' | 'ott' | 'music' | 'software' | 'life';
+  featured?: boolean | null;
+  /**
+   * 비우면 가격 대신 "겜스고에서 확인"으로 표시됩니다.
+   */
+  monthlyPrice?: number | null;
+  /**
+   * 예: 12개월 기준 월 환산
+   */
+  priceNote?: string | null;
+  summary: string;
+  features?:
+    | {
+        text: string;
+        id?: string | null;
+      }[]
+    | null;
+  faq?:
+    | {
+        q: string;
+        a: string;
+        id?: string | null;
+      }[]
+    | null;
+  logo?: string | null;
+  /**
+   * 연결하면 그 서비스의 요금표와 글에 반값 구독 버튼이 붙습니다.
+   */
+  service?: (number | null) | Service;
+  affiliateLink: number | AffiliateLink;
+  verifiedAt: string;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "affiliate-links".
+ */
+export interface AffiliateLink {
+  id: number;
+  name: string;
+  /**
+   * 사이트 안 주소 /go/주소 로 연결됩니다.
+   */
+  slug: string;
+  partner?: string | null;
+  url: string;
   updatedAt: string;
   createdAt: string;
 }
@@ -301,22 +368,6 @@ export interface Plan {
   createdAt: string;
 }
 /**
- * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "affiliate-links".
- */
-export interface AffiliateLink {
-  id: number;
-  name: string;
-  /**
-   * 사이트 안 주소 /go/주소 로 연결됩니다.
-   */
-  slug: string;
-  partner?: string | null;
-  url: string;
-  updatedAt: string;
-  createdAt: string;
-}
-/**
  * 종료일이 지나면 이달의 할인에서 자동으로 빠집니다.
  *
  * This interface was referenced by `Config`'s JSON-Schema
@@ -352,53 +403,6 @@ export interface AffiliateClick {
   id: number;
   link: number | AffiliateLink;
   from?: string | null;
-  updatedAt: string;
-  createdAt: string;
-}
-/**
- * 겜스고 공유 구독 상품입니다. 가격은 겜스고 목록의 월 환산가이며 확인일을 함께 적습니다.
- *
- * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "gamsgo-products".
- */
-export interface GamsgoProduct {
-  id: number;
-  name: string;
-  /**
-   * 사이트 안 주소 /half/주소
-   */
-  slug: string;
-  category: 'ai' | 'ott' | 'music' | 'software' | 'life';
-  featured?: boolean | null;
-  /**
-   * 비우면 가격 대신 "겜스고에서 확인"으로 표시됩니다.
-   */
-  monthlyPrice?: number | null;
-  /**
-   * 예: 12개월 기준 월 환산
-   */
-  priceNote?: string | null;
-  summary: string;
-  features?:
-    | {
-        text: string;
-        id?: string | null;
-      }[]
-    | null;
-  faq?:
-    | {
-        q: string;
-        a: string;
-        id?: string | null;
-      }[]
-    | null;
-  logo?: string | null;
-  /**
-   * 연결하면 그 서비스의 요금표와 글에 반값 구독 버튼이 붙습니다.
-   */
-  service?: (number | null) | Service;
-  affiliateLink: number | AffiliateLink;
-  verifiedAt: string;
   updatedAt: string;
   createdAt: string;
 }
@@ -554,6 +558,7 @@ export interface PostsSelect<T extends boolean = true> {
   ogImage?: T;
   content?: T;
   relatedServices?: T;
+  gamsgoProducts?: T;
   relatedPosts?: T;
   sources?:
     | T

@@ -11,7 +11,9 @@ import { PlanTable } from '@/components/PlanTable'
 import { RichText } from '@/components/RichText'
 import { ShareBar } from '@/components/ShareBar'
 import { getPlanRows } from '@/lib/data'
-import { cheapestByService, getHalfProducts, getOfficialFloor } from '@/lib/half'
+import { categoryPath } from '@/lib/categories'
+import { cheapestByService, getHalfProducts, getOfficialFloor, serviceIdOf } from '@/lib/half'
+import type { GamsgoProduct } from '@/payload-types'
 import { absoluteUrl, getClient, publishedWhere, SITE_URL } from '@/lib/payload'
 import { formatDate } from '@/lib/pricing'
 import { pageMeta, publisher } from '@/lib/seo'
@@ -59,14 +61,17 @@ export default async function PostPage({ params }: Props) {
   const hero = typeof post.heroImage === 'object' ? post.heroImage : null
   const category = typeof post.category === 'object' ? post.category : null
   const serviceIds = (post.relatedServices ?? []).map((s) => (typeof s === 'object' ? s.id : s))
+  // Products picked on the post win over the service lookup: they name the exact thing the post is about.
+  const picked = (post.gamsgoProducts ?? []).filter((p): p is GamsgoProduct => typeof p === 'object')
+  const pickedServiceIds = picked.map(serviceIdOf).filter((id): id is number => id !== null)
   const from = `post:${post.slug}`
   const [rows, halfProducts, floor] = await Promise.all([
     serviceIds.length ? getPlanRows(from, { serviceIds }) : [],
-    serviceIds.length ? getHalfProducts({ serviceIds }) : [],
-    getOfficialFloor(serviceIds),
+    !picked.length && serviceIds.length ? getHalfProducts({ serviceIds }) : [],
+    getOfficialFloor([...new Set([...serviceIds, ...pickedServiceIds])]),
   ])
   // One product per service keeps the hook box short.
-  const hooks = Object.values(cheapestByService(halfProducts))
+  const hooks = picked.length ? picked.slice(0, 3) : Object.values(cheapestByService(halfProducts))
   const related = (post.relatedPosts ?? []).filter((p) => typeof p === 'object')
   const url = `${SITE_URL}/posts/${post.slug}`
 
@@ -92,7 +97,7 @@ export default async function PostPage({ params }: Props) {
         eyebrow={
           <Breadcrumbs
             items={[
-              ...(category ? [{ name: category.title, path: `/${category.slug}` }] : []),
+              ...(category ? [{ name: category.title, path: categoryPath(category.slug) }] : []),
               { name: post.title, path: `/posts/${post.slug}` },
             ]}
           />

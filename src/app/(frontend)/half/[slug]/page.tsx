@@ -14,7 +14,8 @@ import { PlanTable } from '@/components/PlanTable'
 import { ShareBar } from '@/components/ShareBar'
 import { getPlanRows } from '@/lib/data'
 import { CATEGORY_LABEL, GAMSGO_CODE, getHalfProduct, getHalfProducts, halfHref } from '@/lib/half'
-import { SITE_URL } from '@/lib/payload'
+import { PostList } from '@/components/PostList'
+import { getClient, publishedWhere, SITE_URL } from '@/lib/payload'
 import { formatDate, formatPrice } from '@/lib/pricing'
 import { pageMeta } from '@/lib/seo'
 
@@ -80,9 +81,18 @@ export default async function HalfProductPage({ params }: Props) {
   const service = typeof product.service === 'object' ? product.service : null
   const from = `half:${product.slug}`
   const href = halfHref(product, from)
-  const [rows, others] = await Promise.all([
+  const [rows, others, guides] = await Promise.all([
     service ? getPlanRows(from, { serviceIds: [service.id] }) : [],
     getHalfProducts({ category: product.category, limit: 7 }),
+    getClient().then((payload) =>
+      payload.find({
+        collection: 'posts',
+        where: { and: [...publishedWhere().and, { gamsgoProducts: { contains: product.id } }] },
+        limit: 12,
+        depth: 1,
+        sort: '-publishedAt',
+      }),
+    ),
   ])
   const official = rows.filter((r) => r.monthlyPrice > 0 && r.currency === 'KRW')
   const cheapestOfficial = official.length ? Math.min(...official.map((r) => r.monthlyPrice)) : null
@@ -261,6 +271,14 @@ export default async function HalfProductPage({ params }: Props) {
           <ShareBar card text={product.summary} title={`${product.name} 반값 구독`} url={url} />
         </div>
       </section>
+      {guides.docs.length ? (
+        <section className="section">
+          <div className="frame">
+            <h2>{product.name} 가격·할인 가이드</h2>
+            <PostList posts={guides.docs} />
+          </div>
+        </section>
+      ) : null}
       {related.length ? (
         <section className="section section--tone">
           <div className="frame">

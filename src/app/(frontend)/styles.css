@@ -1522,3 +1522,15 @@ small {
 .section--tone .deals .button--quiet:hover {
   background: var(--accent-soft);
 }
+
+.pager { display: flex; gap: 1rem; justify-content: center; align-items: center; margin: 2rem 0; font-weight: 600; }
+.pager a { text-decoration: underline; }
+
+
+.prose .lexical-table-container { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 1.25rem 0; }
+.prose .lexical-table { width: 100%; font-size: 0.95em; }
+.prose .lexical-table th { background: #f2f7f4; font-weight: 700; white-space: nowrap; text-align: left; }
+.prose .lexical-table td, .prose .lexical-table th { border-color: #dfe5e1 !important; padding: 10px 12px !important; vertical-align: top; }
+.prose .lexical-table p { margin: 0; }
+.prose blockquote { border-left: 4px solid #0f8a5f; background: #f4faf7; margin: 1.25rem 0; padding: 0.75rem 1rem; border-radius: 0 8px 8px 0; }
+.prose blockquote p { margin: 0.25rem 0; }

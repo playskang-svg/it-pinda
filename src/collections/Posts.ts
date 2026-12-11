@@ -95,6 +95,14 @@ export const Posts: CollectionConfig = {
       admin: { description: '고르면 본문 앞에 해당 서비스의 공식 요금표가 들어갑니다.' },
     },
     {
+      name: 'gamsgoProducts',
+      label: '구독할인 상품',
+      type: 'relationship',
+      relationTo: 'gamsgo-products',
+      hasMany: true,
+      admin: { description: '고르면 글의 할인 버튼이 이 상품으로 연결되고, 상품 페이지에 이 글이 뜩니다.' },
+    },
+    {
       name: 'relatedPosts',
       label: '함께 볼 글',
       type: 'relationship',
