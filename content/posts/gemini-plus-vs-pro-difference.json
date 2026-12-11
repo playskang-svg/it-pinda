@@ -1,0 +1,183 @@
+{
+ "slug": "gemini-plus-vs-pro-difference",
+ "title": "제미나이 Plus와 Pro 차이, 7,500원과 29,000원 중 뭘 고를까",
+ "metaTitle": "제미나이 프로 차이: Plus 7,500원 vs Pro 29,000원 비교표",
+ "summary": "Google AI Plus는 월 7,500원에 사용량 2배·400GB, Pro는 월 29,000원에 4배·5TB·100만 토큰입니다. Docs·Sheets 연동과 AI 크레딧 구매는 Pro부터 됩니다.",
+ "category": "ai",
+ "products": [
+  "gemini"
+ ],
+ "services": [
+  "google-ai"
+ ],
+ "related": [
+  "google-ai-pricing",
+  "gemini-free-vs-paid-difference",
+  "gemini-neon-hydrogen-carbon-plan",
+  "google-one-storage-vs-ai-plan"
+ ],
+ "sources": [
+  {
+   "label": "Google One, Google AI 요금제 안내",
+   "url": "https://one.google.com/about/google-ai-plans/"
+  },
+  {
+   "label": "Google One 요금제 선택",
+   "url": "https://one.google.com/about/plans"
+  },
+  {
+   "label": "Gemini 고객센터, Google AI 구독자의 Gemini 앱 한도",
+   "url": "https://support.google.com/gemini/answer/16275805"
+  },
+  {
+   "label": "Google One 고객센터, AI 크레딧 구매",
+   "url": "https://support.google.com/googleone/answer/17103110"
+  }
+ ],
+ "verifiedAt": "2026-12-11",
+ "body": [
+  {
+   "p": "제미나이 Plus와 Pro의 차이는 가격 3.9배만큼 사용량과 연동 범위가 벌어진다는 점입니다. 2026년 12월 11일 공식 페이지 기준 Plus는 월 7,500원에 사용량 2배·400GB, Pro는 월 29,000원에 사용량 4배·5TB입니다."
+  },
+  {
+   "quote": [
+    "Plus: 7,500원, 2배, 400GB, Gmail의 Gemini",
+    "Pro: 29,000원, 4배, 5TB, Docs·Sheets·Drive까지",
+    "AI 크레딧 추가 구매·100만 토큰은 Pro부터"
+   ]
+  },
+  {
+   "h2": "제미나이 Plus와 Pro, 표로 보면 무엇이 다른가요?"
+  },
+  {
+   "table": {
+    "head": [
+     "항목",
+     "AI Plus",
+     "AI Pro"
+    ],
+    "rows": [
+     [
+      "월 요금",
+      "7,500원",
+      "29,000원"
+     ],
+     [
+      "사용량(미가입 대비)",
+      "2배",
+      "4배"
+     ],
+     [
+      "대표 모델",
+      "Gemini 4 Hydrogen",
+      "Gemini 4 Neon"
+     ],
+     [
+      "컨텍스트",
+      "128,000토큰",
+      "100만 토큰"
+     ],
+     [
+      "저장공간",
+      "400GB",
+      "5TB"
+     ],
+     [
+      "Flow 크레딧",
+      "월 200",
+      "월 1,000"
+     ],
+     [
+      "Google Cloud 크레딧",
+      "없음",
+      "월 US$10"
+     ],
+     [
+      "AI 크레딧 구매",
+      "불가",
+      "가능"
+     ]
+    ]
+   }
+  },
+  {
+   "p": "표의 값은 Google One의 Google AI 요금제 비교표와 Gemini 고객센터 한도 안내에서 옮겼습니다. Plus의 저장공간은 비교표에 '400 GB or 2 TB'로 적혀 있고, 2TB Plus는 월 11,900원으로 따로 판매됩니다."
+  },
+  {
+   "h2": "Plus로 충분한 경우는 언제인가요?"
+  },
+  {
+   "p": "질문과 글쓰기 위주이고 무료 한도가 가끔 모자란 정도라면 Plus가 맞습니다. 무료 대비 사용량이 2배이고, 컨텍스트도 32,000토큰에서 128,000토큰으로 4배 커집니다."
+  },
+  {
+   "p": "Gmail에서 Gemini를 쓰는 것과 400GB 저장공간이 같이 붙기 때문에, 구글 드라이브나 포토 용량이 부족했던 사람에게는 체감이 큰 요금제입니다."
+  },
+  {
+   "p": "Plus도 동영상 생성(Omni Flash)과 Flow 크레딧 월 200개가 들어 있어 가끔 짧은 영상을 만들어 보는 용도로는 쓸 수 있습니다."
+  },
+  {
+   "h2": "Pro가 필요한 경우는 언제인가요?"
+  },
+  {
+   "ul": [
+    "수백 페이지 PDF, 긴 코드처럼 큰 자료를 자주 넣을 때(100만 토큰)",
+    "Docs·Sheets·Slides·Drive 안에서 Gemini를 쓰고 싶을 때",
+    "이미지·동영상 생성과 Deep Research를 매일 여러 번 쓸 때",
+    "한도가 차도 AI 크레딧을 사서 바로 이어 쓰고 싶을 때"
+   ]
+  },
+  {
+   "p": "구글 고객센터는 AI 크레딧을 Google AI Pro와 Ultra에서만 구매할 수 있고 Plus에서는 살 수 없다고 명시합니다. 작업이 끊기면 안 되는 업무용이라면 이 차이가 중요합니다."
+  },
+  {
+   "h2": "가격 대비로 보면 어느 쪽이 나은가요?"
+  },
+  {
+   "p": [
+    "사용량만 놓고 보면 Plus는 7,500원에 2배, Pro는 29,000원에 4배라 단순 배수당 가격은 Plus가 쌉니다. 대신 Pro에는 5TB 저장공간, Docs 연동, 큰 컨텍스트가 붙습니다. 무료와의 차이는 ",
+    {
+     "text": "제미나이 무료 유료 차이",
+     "url": "/posts/gemini-free-vs-paid-difference"
+    },
+    " 글에서 따로 비교했습니다."
+   ]
+  },
+  {
+   "p": [
+    "Pro를 싸게 쓰는 방법으로는 연간 결제(290,000원)와 가족 공유가 있습니다. 공유 구독 서비스 겜스고 목록에서는 제미나이 상품이 월 환산 2,666원부터 표시됩니다(2026년 11월 1일 겜스고 목록 기준, 기간·옵션에 따라 다름). 정식 결제가 아니라 구글 약관과 다를 수 있습니다. ",
+    {
+     "text": "제미나이 반값 가격 비교",
+     "url": "/half/gemini"
+    }
+   ]
+  },
+  {
+   "h2": "자주 묻는 질문"
+  },
+  {
+   "h3": "Q. Plus에서 Pro로 올리면 바로 적용되나요?"
+  },
+  {
+   "p": "업그레이드는 바로 적용됩니다. 남은 금액 처리 방식은 결제 경로와 요금제에 따라 다르다고 안내됩니다."
+  },
+  {
+   "h3": "Q. Plus에도 동영상 생성이 있나요?"
+  },
+  {
+   "p": "있습니다. Plus·Pro 모두 동영상 생성 모델로 Omni Flash가 표시돼 있고, 한도 수준만 다릅니다."
+  },
+  {
+   "h3": "Q. 예전 AI Premium은 어느 쪽인가요?"
+  },
+  {
+   "p": "구글은 Google AI Premium의 이름이 Google AI Plus로 바뀌었다고 안내합니다."
+  },
+  {
+   "h2": "결론"
+  },
+  {
+   "p": "가볍게 더 쓰고 싶다면 Plus 7,500원, 업무 문서 연동과 큰 자료 처리가 필요하면 Pro 29,000원이 맞습니다. 지금 무료 한도에 얼마나 자주 닿는지부터 설정의 '사용량 한도'에서 확인해 보세요."
+  }
+ ],
+ "publishedAt": "2026-12-11T10:00:22.824Z"
+}

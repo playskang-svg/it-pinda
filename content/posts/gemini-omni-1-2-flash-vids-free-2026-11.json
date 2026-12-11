@@ -1,0 +1,162 @@
+{
+ "slug": "gemini-omni-1-2-flash-vids-free-2026-11",
+ "title": "구글 Vids에서 AI 영상 월 3개 무료(2026년 11월 5일): Gemini Omni 1.2 Flash 정리",
+ "metaTitle": "Gemini Omni 1.2 Flash 출시, 구글 Vids 15초 영상 월 3개 무료",
+ "summary": "구글은 2026년 11월 5일 영상 생성 모델 Gemini Omni 1.2 Flash를 내놓으며 구글 계정만 있으면 Google Vids에서 15초 영상을 한 달 3개까지 무료로 만들게 했습니다. API 가격은 720p 기준 초당 0.07달러로 이전보다 30% 내렸습니다.",
+ "category": "news",
+ "products": [
+  "gemini"
+ ],
+ "services": [
+  "google-ai"
+ ],
+ "related": [
+  "ai-video-generator-price-compare",
+  "ai-free-plans-before-paying",
+  "gemini-free-vs-paid-difference",
+  "google-ai-ultra-price-5x-20x"
+ ],
+ "sources": [
+  {
+   "label": "Google 블로그: Omni 1.2 Flash in Google Vids at no cost (2026년 11월 5일)",
+   "url": "https://blog.google/products-and-platforms/products/workspace/omni-1-2-flash-google-vids/"
+  },
+  {
+   "label": "Google 블로그: Gemini Omni 1.2 Flash (2026년 11월 5일)",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/"
+  },
+  {
+   "label": "Google Cloud 블로그: Gemini Omni 1.2 Flash GA",
+   "url": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-omni-1-2-flash-generally-available"
+  },
+  {
+   "label": "Google 블로그: 2026년 11월 AI 발표 모음",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026"
+  }
+ ],
+ "verifiedAt": "2026-12-11",
+ "body": [
+  {
+   "p": "짧은 AI 영상이 가끔 필요한 정도라면 유료 영상 생성 구독 없이 해결할 길이 생겼습니다. 구글은 2026년 11월 5일 Google Vids를 새 영상 모델 Gemini Omni 1.2 Flash로 바꾸고, 구글 계정이나 워크스페이스 구독이 있는 누구나 15초 영상을 한 달 최대 3개까지 무료로 만들 수 있게 했습니다."
+  },
+  {
+   "quote": [
+    "11월 5일 Gemini Omni 1.2 Flash 정식 출시",
+    "Google Vids: 15초 영상 월 3개 무료(구글 계정 누구나)",
+    "API 가격 720p 초당 0.07달러, 이전 1.1 Flash보다 30% 인하"
+   ]
+  },
+  {
+   "h2": "Gemini Omni 1.2 Flash는 무엇이 달라졌나요?"
+  },
+  {
+   "p": "구글 발표에 따르면 한 번에 만드는 영상 길이가 10초에서 15초로 늘었습니다. 참고 이미지와 영상을 더 잘 따라 인물, 상품, 브랜드 요소가 장면마다 일관되게 유지되고, 대화하듯 여러 번 고쳐 달라고 요청하는 편집도 됩니다."
+  },
+  {
+   "p": "초안은 360p나 720p로 빠르게 뽑고, 마음에 드는 결과만 1080p나 4K로 올리는 방식도 안내했습니다. 내레이션 음성도 더 자연스러워졌다고 설명합니다."
+  },
+  {
+   "p": "Gemini API 변경 로그는 세부 사양도 적었습니다. 참고 이미지는 최대 6장까지 넣을 수 있고, 대화형 편집으로 한 번에 3~10초씩 영상을 이어 붙여 총 30초까지 늘릴 수 있습니다. 첫 장면과 마지막 장면을 정해 주고 그 사이를 채우는 기능도 3~10초 길이로 제공됩니다."
+  },
+  {
+   "p": "무료 Vids에서 이 기능을 모두 쓸 수 있는지는 발표문에 따로 적혀 있지 않습니다. 발표문이 분명히 밝힌 무료 범위는 15초 영상 월 3개입니다."
+  },
+  {
+   "h2": "어디서 얼마에 쓸 수 있나요?"
+  },
+  {
+   "table": {
+    "head": [
+     "사용처",
+     "대상",
+     "비용"
+    ],
+    "rows": [
+     [
+      "Google Vids",
+      "구글 계정·워크스페이스 사용자",
+      "15초 영상 월 3개 무료"
+     ],
+     [
+      "Gemini API",
+      "개발자",
+      "720p 초당 0.07달러"
+     ],
+     [
+      "Gemini for business",
+      "기업 고객",
+      "계약 조건에 따름"
+     ]
+    ]
+   }
+  },
+  {
+   "p": "API 가격은 구글 클라우드 블로그의 720p 기준이고, 다른 해상도도 비슷한 폭으로 내렸다고 적혀 있습니다. 개발자 변경 로그는 유료 등급의 요청 한도를 두 배로 늘렸다고 밝혔습니다."
+  },
+  {
+   "h2": "Google Vids 무료 영상은 어떻게 만드나요?"
+  },
+  {
+   "ol": [
+    "브라우저에서 vids.new 로 들어갑니다",
+    "만들 장면을 문장으로 설명하거나 참고 이미지를 올립니다",
+    "15초 영상을 만든 뒤 Vids 편집기에서 자막과 음악을 붙입니다"
+   ]
+  },
+  {
+   "p": "구글은 상품 홍보 영상, 여행 사진으로 만든 짧은 영상, 수업 자료 설명 영상을 예로 들었습니다. 한 달 3개는 계정 기준 무료 한도이니 연습용으로 먼저 써 보는 편이 좋습니다."
+  },
+  {
+   "h2": "그래서 AI 영상 구독을 끊어도 될까요?"
+  },
+  {
+   "p": "한 달에 짧은 영상 몇 개만 필요하다면 무료 Vids 한도로 버틸 수 있는지 먼저 확인할 만합니다. 반대로 매주 여러 편을 만들거나 더 긴 영상을 이어 붙여야 한다면 무료 3개로는 모자라 유료 도구나 API 사용이 필요합니다."
+  },
+  {
+   "p": "이미 영상 생성 도구를 구독 중이라면 한 달 사용 편수를 세어 보고, 3편 이하라면 해지 후 Vids로 옮겨도 되는지 시험해 보세요. 상업적 이용 조건은 도구마다 다르니 함께 확인해야 합니다."
+  },
+  {
+   "p": [
+    "유료 영상 도구 가격은 ",
+    {
+     "text": "AI 영상 생성 가격 비교",
+     "url": "/posts/ai-video-generator-price-compare"
+    },
+    ", 무료로 먼저 써 볼 AI 도구는 ",
+    {
+     "text": "결제 전 써 볼 AI 무료 요금제",
+     "url": "/posts/ai-free-plans-before-paying"
+    },
+    "에 정리했습니다."
+   ]
+  },
+  {
+   "h2": "자주 묻는 질문"
+  },
+  {
+   "h3": "Q. 개인 구글 계정도 무료인가요?"
+  },
+  {
+   "p": "A. 공식 블로그는 구글 계정이나 워크스페이스 구독이 있는 누구나 월 3개까지 무료로 만들 수 있다고 밝혔습니다."
+  },
+  {
+   "h3": "Q. 영상은 몇 초까지 만들 수 있나요?"
+  },
+  {
+   "p": "A. Omni 1.2 Flash는 한 번에 최대 15초 영상을 만듭니다. 이전 버전은 10초였습니다."
+  },
+  {
+   "h3": "Q. 제미나이 앱에서도 Omni 1.2를 쓰나요?"
+  },
+  {
+   "p": "A. 11월 5일 발표의 무료 제공 범위는 Google Vids입니다. 앱의 영상 생성 한도는 요금제별로 다르니 요금제 페이지에서 확인하세요."
+  },
+  {
+   "h2": "결론"
+  },
+  {
+   "p": "2026년 11월 5일 나온 Gemini Omni 1.2 Flash로 구글 계정만 있으면 15초 AI 영상을 한 달 3개까지 무료로 만들 수 있게 됐습니다. 영상 생성 구독을 쓰고 있다면 이번 달 실제 사용 편수와 Vids 무료 한도를 비교해 보세요."
+  }
+ ],
+ "publishedAt": "2027-01-09T10:57:00.000Z"
+}

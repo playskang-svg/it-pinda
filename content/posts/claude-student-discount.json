@@ -1,0 +1,186 @@
+{
+ "slug": "claude-student-discount",
+ "title": "클로드 학생 할인 있나요? 대학생이 쓸 수 있는 공식 경로 정리 (2026년 12월)",
+ "metaTitle": "클로드 학생 할인 여부와 대학생 무료로 쓰는 방법",
+ "summary": "2026년 12월 기준 클로드 개인 요금제(Pro·Max·Ultra)에는 학생 할인이 없습니다. 학교가 계약한 Claude for Education 계정, 무료 플랜, Pro 연간 결제가 현실적인 선택지입니다.",
+ "category": "ai",
+ "products": [],
+ "services": [
+  "claude"
+ ],
+ "related": [
+  "claude-free-plan-limits",
+  "claude-pro-annual-vs-monthly",
+  "ai-student-subscription-guide",
+  "gemini-student-free-ai-plus"
+ ],
+ "sources": [
+  {
+   "label": "Claude 고객센터: What is the Pro plan?",
+   "url": "https://support.claude.com/en/articles/8325606-what-is-the-pro-plan"
+  },
+  {
+   "label": "Claude for higher education",
+   "url": "https://claude.com/solutions/education"
+  },
+  {
+   "label": "Claude 고객센터: Use Claude for Education at your university",
+   "url": "https://support.claude.com/en/articles/11139144-use-claude-for-education-at-your-university"
+  },
+  {
+   "label": "Claude Campus program",
+   "url": "https://claude.com/programs/campus"
+  },
+  {
+   "label": "Claude 요금제 페이지(claude.com/pricing)",
+   "url": "https://claude.com/pricing"
+  }
+ ],
+ "body": [
+  {
+   "p": "클로드에는 학생 개인이 신청하는 할인 요금제가 없습니다. 고객센터는 Pro, Max, Ultra 같은 개인 요금제에 표준 할인 가격이 없고, 지원팀이 개별 할인이나 쿠폰을 발급하지 않는다고 밝힙니다."
+  },
+  {
+   "quote": [
+    "개인 학생 할인: 없음(2026년 12월 11일 고객센터 기준)",
+    "학교가 계약하면 Claude for Education 계정으로 사용",
+    "혼자 쓴다면 무료 플랜 또는 Pro 연간 결제(월 17달러꼴)"
+   ]
+  },
+  {
+   "h2": "클로드 학생 할인은 정말 없나요?"
+  },
+  {
+   "p": "2026년 12월 11일 확인한 고객센터 Pro 요금제 안내는 \"개인 요금제에 표준 할인 가격을 제공하지 않는다\"고 적고, 가끔 기간 한정 프로모션을 공식 채널로 알린다고만 설명합니다. claude.com/pricing의 개인 요금제에도 학생 인증 항목은 없습니다."
+  },
+  {
+   "p": "인터넷에서 \"학생 인증하면 반값\" 같은 글이나 할인 코드를 보더라도 공식 페이지에서는 확인되지 않습니다. 결제 전에 공식 요금 페이지와 결제 화면 금액을 직접 확인하는 것이 안전합니다."
+  },
+  {
+   "h2": "학생이 쓸 수 있는 공식 경로는 무엇인가요?"
+  },
+  {
+   "table": {
+    "head": [
+     "경로",
+     "대상",
+     "비용"
+    ],
+    "rows": [
+     [
+      "Claude for Education",
+      "학교가 계약한 대학 구성원",
+      "학교가 계약, 학생 개별 결제 없음"
+     ],
+     [
+      "무료 플랜",
+      "누구나",
+      "0원"
+     ],
+     [
+      "Pro 연간 결제",
+      "누구나",
+      "연 200달러(월 17달러꼴)"
+     ],
+     [
+      "Claude Campus 프로그램",
+      "선발된 학생 리더",
+      "활동비 3,600달러 지급"
+     ]
+    ]
+   }
+  },
+  {
+   "p": "Claude for Education은 학생, 교수진, 직원을 포함해 대학 전체가 계약하는 요금제입니다. 학교 계정으로 쓰면 고객센터 기준으로 더 긴 맥락, 최신 모델, 프로젝트, 개인 요금제보다 많은 사용량, 혼잡 시간 우선 접속이 제공됩니다. 학교마다 기능과 정책이 다를 수 있어 학교 IT 부서에 확인하라고 안내합니다."
+  },
+  {
+   "p": "Claude Campus는 학생 리더를 뽑는 프로그램이고 요금 할인과는 관계가 없습니다. 학부생은 Claude Builder Club, 대학원생은 Campus Conversations, 박사과정은 Claude Science 워크숍을 이끄는 역할이고 각각 3,600달러의 활동비가 안내돼 있습니다."
+  },
+  {
+   "h2": "우리 학교가 계약했는지 어떻게 아나요?"
+  },
+  {
+   "ol": [
+    "학교 IT 부서나 포털 공지에서 \"Claude for Education\" 검색",
+    "학교 이메일로 claude.ai 로그인 시도",
+    "안내가 없으면 학교 IT 부서에 문의"
+   ]
+  },
+  {
+   "p": "한국 대학의 계약 현황은 공식 페이지에 목록으로 공개돼 있지 않습니다. 해외 대학은 스탠퍼드처럼 학교 IT 페이지에 신청 경로를 따로 올려 두는 경우가 있습니다."
+  },
+  {
+   "h2": "혼자 결제한다면 어떻게 아끼나요?"
+  },
+  {
+   "p": [
+    [
+     "먼저 무료 플랜으로 과제와 공부에 충분한지 확인하세요. 무료로도 Sonnet, Haiku, 웹 검색, 파일 생성, 프로젝트 5개까지 됩니다. 한도는 ",
+     {
+      "text": "클로드 무료 버전 한도",
+      "url": "/posts/claude-free-plan-limits"
+     },
+     "에 정리했습니다."
+    ]
+   ]
+  },
+  {
+   "p": [
+    [
+     "Pro가 꼭 필요하고 1년 넘게 쓸 계획이면 연간 결제가 월간보다 40달러 낮습니다. 다만 환불이 원칙적으로 안 되므로 월간으로 한두 달 써 본 뒤 바꾸는 편이 안전합니다. 다른 AI의 학생 혜택은 ",
+     {
+      "text": "AI 학생 구독 가이드",
+      "url": "/posts/ai-student-subscription-guide"
+     },
+     "와 ",
+     {
+      "text": "제미나이 학생 무료 혜택",
+      "url": "/posts/gemini-student-free-ai-plus"
+     },
+     "에 있습니다."
+    ]
+   ]
+  },
+  {
+   "h2": "연구하는 학생이나 비영리 단체라면?"
+  },
+  {
+   "p": "claude.com의 교육 페이지에는 학술·비영리 연구기관 과학자를 위한 \"Claude Team plan for scientists\" 안내가 따로 있습니다. 연구실 단위로 쓰는 대학원생이라면 소속 기관이 이 경로에 해당하는지 확인해 볼 만합니다."
+  },
+  {
+   "p": "고객센터는 자격을 갖춘 비영리 단체가 Team과 Enterprise 요금제에서 할인 가격을 받을 수 있다고도 밝힙니다. 개인 학생 할인은 아니지만 동아리나 비영리 프로젝트 팀이라면 단체 자격을 검토해 볼 수 있습니다."
+  },
+  {
+   "p": "학생 신분만으로 받는 할인은 없고, 학교·단체 계약이나 무료 플랜이 현실적인 길입니다."
+  },
+  {
+   "h2": "자주 묻는 질문"
+  },
+  {
+   "h3": "Q. 학교 이메일로 가입하면 할인되나요?"
+  },
+  {
+   "p": "A. 개인 요금제에는 학교 이메일 할인이 없습니다. 학교가 Claude for Education을 계약한 경우에만 학교 계정으로 혜택을 받습니다."
+  },
+  {
+   "h3": "Q. 교사 할인은 있나요?"
+  },
+  {
+   "p": "A. claude.com에는 초중고 교사를 위한 Claude for Teachers 인증 안내가 따로 있습니다. 조건은 해당 페이지에서 확인하세요."
+  },
+  {
+   "h3": "Q. 학교 계정으로 과제를 대신 쓰게 해도 되나요?"
+  },
+  {
+   "p": "A. 고객센터는 학교의 학업 윤리 정책을 따르고, 혼자 해야 하는 과제를 대신 완성하는 데 쓰지 말라고 안내합니다."
+  },
+  {
+   "h2": "결론"
+  },
+  {
+   "p": "클로드에는 학생 개인 할인이 없고, 학교 계약 계정이 가장 확실한 공식 경로입니다. 학교 IT 부서에 Claude for Education 계약 여부부터 문의해 보세요."
+  }
+ ],
+ "verifiedAt": "2026-12-11",
+ "publishedAt": "2027-01-11T04:51:00.000Z"
+}

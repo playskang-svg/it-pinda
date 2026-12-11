@@ -1,0 +1,157 @@
+{
+ "slug": "gemini-neon-hydrogen-carbon-plan",
+ "title": "제미나이 네온·하이드로젠·카본, 어떤 요금제에서 쓸 수 있나요?",
+ "metaTitle": "제미나이 네온은 Pro부터: Hydrogen(Plus)·Neon(Pro)·Carbon(Ultra)",
+ "summary": "2026년 12월 공식 페이지 기준 Gemini 4 Hydrogen은 Plus(7,500원), Gemini 4 Neon은 Pro(29,000원), Gemini 4 Carbon은 Ultra(119,000원부터) 요금제에 붙어 있습니다.",
+ "category": "ai",
+ "products": [
+  "gemini",
+  "google-ai-ultra"
+ ],
+ "services": [
+  "google-ai"
+ ],
+ "related": [
+  "gemini-plus-vs-pro-difference",
+  "google-ai-ultra-price-5x-20x",
+  "gemini-free-vs-paid-difference",
+  "nanobanana-2-3-pro-difference"
+ ],
+ "sources": [
+  {
+   "label": "Google One, Google AI 요금제 안내",
+   "url": "https://one.google.com/about/google-ai-plans/"
+  },
+  {
+   "label": "Gemini 구독 요금제 페이지",
+   "url": "https://gemini.google/subscriptions/"
+  },
+  {
+   "label": "Gemini 고객센터, 모델 액세스 및 한도 변경사항",
+   "url": "https://support.google.com/gemini/answer/17004136"
+  }
+ ],
+ "verifiedAt": "2026-12-11",
+ "body": [
+  {
+   "p": "제미나이 네온(Gemini 4 Neon)을 Gemini 앱에서 쓰려면 Google AI Pro(월 29,000원) 이상이 필요합니다. 2026년 12월 11일 Google AI 요금제 페이지 기준 Hydrogen은 Plus, Neon은 Pro, Carbon은 Ultra의 대표 모델로 표시돼 있습니다."
+  },
+  {
+   "quote": [
+    "Hydrogen: 일상적인 지원용, Plus부터",
+    "Neon: 심층 분석용, Pro부터",
+    "Carbon: 코딩·복잡한 작업용, Ultra 전용(앱 기준)"
+   ]
+  },
+  {
+   "h2": "제미나이 네온·하이드로젠·카본은 각각 무엇인가요?"
+  },
+  {
+   "table": {
+    "head": [
+     "모델",
+     "구글 설명",
+     "앱에서 쓰려면"
+    ],
+    "rows": [
+     [
+      "Gemini 4 Hydrogen",
+      "일상적인 지원",
+      "AI Plus 7,500원"
+     ],
+     [
+      "Gemini 4 Neon",
+      "심층 분석",
+      "AI Pro 29,000원"
+     ],
+     [
+      "Gemini 4 Carbon",
+      "코딩·복잡한 작업",
+      "AI Ultra 119,000원부터"
+     ]
+    ]
+   }
+  },
+  {
+   "p": "설명 문구는 Google One의 Google AI 요금제 페이지에서 요금제별 혜택 항목을 옮긴 것입니다. 상위 요금제는 아래 모델도 함께 쓰며, Ultra는 세 모델 모두 가장 높은 수준으로 이용한다고 Gemini 구독 페이지에 적혀 있습니다."
+  },
+  {
+   "h2": "무료 계정은 어떤 모델을 쓰나요?"
+  },
+  {
+   "p": "Gemini 고객센터에 따르면 2026년 10월 9일부터 AI 요금제가 없는 계정은 자동 모델 선택이 기본입니다. 대부분의 질문은 가장 빠른 Flash-Lite로 보내지고, 깊은 추론이 필요한 질문만 Flash나 Pro로 갈 수 있습니다."
+  },
+  {
+   "p": "자동 선택을 끄면 무료 계정은 모든 답에 Flash-Lite를 쓴다고 안내돼 있습니다. 모델마다 낮음·중간·높음 노력 수준을 고를 수 있는데, 높일수록 한도를 더 씁니다."
+  },
+  {
+   "h2": "카본은 Ultra에서만 쓸 수 있나요?"
+  },
+  {
+   "p": "Gemini 앱에서 Carbon을 고르는 건 Ultra 혜택으로 안내됩니다. 다만 Google AI 요금제 FAQ에는 Pro 요금제도 Google 검색 AI 모드에서 Gemini 4 Carbon 모델을 쓸 수 있다고 적혀 있습니다. 앱과 검색의 제공 범위가 다르다는 점을 구분해야 합니다."
+  },
+  {
+   "p": "구글은 Carbon이 더 많은 사고 토큰으로 깊이 추론하고 검증 루프를 길게 돌리도록 설계돼, 코딩·지식 업무·사이버 보안·과학 분야에서 성능을 낸다고 설명합니다."
+  },
+  {
+   "h2": "모델 때문에 요금제를 올릴 가치가 있나요?"
+  },
+  {
+   "p": [
+    "대부분의 글쓰기·요약은 Hydrogen이나 Neon 수준에서 해결되는 경우가 많습니다. 긴 코드베이스 디버깅이나 장시간 에이전트 작업처럼 Carbon이 필요한 일이 매일 있다면 Ultra를 검토할 만합니다. Ultra 가격 구조는 ",
+    {
+     "text": "구글 AI 울트라 가격",
+     "url": "/posts/google-ai-ultra-price-5x-20x"
+    },
+    " 글에 정리했습니다."
+   ]
+  },
+  {
+   "p": [
+    "Plus와 Pro 사이에서 고민한다면 모델보다 컨텍스트(128,000토큰 vs 100만 토큰)와 Docs 연동 차이가 더 크게 느껴질 수 있습니다. ",
+    {
+     "text": "제미나이 Plus와 Pro 차이",
+     "url": "/posts/gemini-plus-vs-pro-difference"
+    },
+    " 글을 함께 보세요."
+   ]
+  },
+  {
+   "h2": "모델 이름이 자주 바뀌는데 어떻게 확인하나요?"
+  },
+  {
+   "p": "같은 Google One 페이지라도 시점과 언어 설정에 따라 Gemini 4 Argon, Gemini 3.1 Pro 같은 다른 이름이 보이는 경우가 있었습니다. 이 글은 2026년 12월 11일 한국 페이지 표기를 따랐습니다."
+  },
+  {
+   "p": "가장 정확한 방법은 Gemini 앱에서 모델 선택 메뉴를 열어 내 계정에 실제로 표시되는 모델을 확인하는 것입니다. 모델 전환은 로그인 상태에서만 됩니다."
+  },
+  {
+   "h2": "자주 묻는 질문"
+  },
+  {
+   "h3": "Q. 네온은 Plus에서 못 쓰나요?"
+  },
+  {
+   "p": "Gemini 구독 페이지에서 Neon 액세스는 Pro 요금제 항목에 적혀 있고, Plus 항목에는 Hydrogen만 표시됩니다."
+  },
+  {
+   "h3": "Q. 한도에 걸리면 어떤 모델로 바뀌나요?"
+  },
+  {
+   "p": "유료 구독자는 한도에 닿아도 Flash-Lite로 대화를 이어갈 수 있다고 안내됩니다."
+  },
+  {
+   "h3": "Q. 겜스고 제미나이 상품도 같은 모델을 쓰나요?"
+  },
+  {
+   "p": "겜스고 상품 설명은 Google AI Pro 혜택을 제공한다고 적고 있습니다. 실제 표시 모델은 활성화 후 앱에서 확인하세요."
+  },
+  {
+   "h2": "결론"
+  },
+  {
+   "p": "제미나이 네온은 Pro부터, 카본은 앱 기준 Ultra에서 쓰는 모델입니다. 이름이 자주 바뀌니 요금제를 결정하기 전에 Gemini 앱 모델 메뉴와 Google AI 요금제 페이지의 현재 표기를 함께 확인하세요."
+  }
+ ],
+ "publishedAt": "2026-12-11T09:54:22.807Z"
+}

@@ -1,0 +1,184 @@
+{
+ "slug": "google-ai-ultra-price-5x-20x",
+ "title": "구글 AI 울트라 가격, 월 119,000원(5배)과 300,000원(20배) 차이",
+ "metaTitle": "구글 AI 울트라 가격: 119,000원 5배 vs 300,000원 20배 비교",
+ "summary": "구글 AI 울트라는 Pro 대비 사용량 5배인 월 119,000원(20TB)과 20배인 월 300,000원(30TB) 두 단계입니다. Flow 크레딧, 클라우드 크레딧 차이를 표로 정리했습니다.",
+ "category": "ai",
+ "products": [
+  "google-ai-ultra"
+ ],
+ "services": [
+  "google-ai"
+ ],
+ "related": [
+  "google-ai-pricing",
+  "google-ai-ultra-cheaper-ways",
+  "gemini-plus-vs-pro-difference",
+  "gemini-neon-hydrogen-carbon-plan"
+ ],
+ "sources": [
+  {
+   "label": "Google One, Google AI 요금제 안내",
+   "url": "https://one.google.com/about/google-ai-plans/"
+  },
+  {
+   "label": "Gemini 소개 페이지(요금)",
+   "url": "https://gemini.google/kr/about"
+  },
+  {
+   "label": "Google One 고객센터, Google AI Ultra 혜택",
+   "url": "https://support.google.com/googleone/answer/16286513"
+  },
+  {
+   "label": "Gemini 고객센터, Google AI 구독자의 Gemini 앱 한도",
+   "url": "https://support.google.com/gemini/answer/16275805"
+  }
+ ],
+ "verifiedAt": "2026-12-11",
+ "body": [
+  {
+   "p": "구글 AI 울트라 가격은 한국 기준 월 119,000원부터입니다. 2026년 12월 11일 공식 페이지 기준 Ultra는 Pro 대비 사용량 5배인 월 ₩119,000(20TB)과 20배인 월 ₩300,000(30TB) 두 단계로 나뉩니다."
+  },
+  {
+   "quote": [
+    "Ultra 5배: 월 119,000원, 20TB, Flow 크레딧 월 10,000",
+    "Ultra 20배: 월 300,000원, 30TB, Flow 크레딧 월 25,000",
+    "Gemini 4 Carbon, Project Genie는 Ultra 전용"
+   ]
+  },
+  {
+   "h2": "구글 AI 울트라는 한 달에 얼마인가요?"
+  },
+  {
+   "p": "Google One의 Google AI 요금제 비교표와 Gemini 소개 페이지에는 Ultra가 '최저 ₩119,000/월'로 표시되고, 상위 단계가 ₩300,000/월로 적혀 있습니다. 연간 요금은 확인 시점 공식 페이지에 표시되지 않았습니다."
+  },
+  {
+   "h2": "Ultra 5배와 20배는 무엇이 다른가요?"
+  },
+  {
+   "table": {
+    "head": [
+     "항목",
+     "Ultra 5배",
+     "Ultra 20배",
+     "참고: Pro"
+    ],
+    "rows": [
+     [
+      "월 요금",
+      "119,000원",
+      "300,000원",
+      "29,000원"
+     ],
+     [
+      "사용량",
+      "Pro의 5배",
+      "Pro의 20배",
+      "미가입의 4배"
+     ],
+     [
+      "저장공간",
+      "20TB",
+      "30TB",
+      "5TB"
+     ],
+     [
+      "Flow 크레딧",
+      "월 10,000",
+      "월 25,000",
+      "월 1,000"
+     ],
+     [
+      "Flow Music 크레딧",
+      "월 30,000",
+      "월 30,000",
+      "월 10,000"
+     ],
+     [
+      "Google Cloud 크레딧",
+      "월 US$40",
+      "월 US$100",
+      "월 US$10"
+     ]
+    ]
+   }
+  },
+  {
+   "p": "표의 값은 Google One의 Google AI 요금제 비교표에서 옮겼습니다. Google Cloud 크레딧은 Google Developer Program 프리미엄 혜택으로 매월 지급되며, 요금제 관리자에게만 제공되고 가족 구성원과는 공유되지 않습니다."
+  },
+  {
+   "h2": "Ultra에만 있는 기능은 무엇인가요?"
+  },
+  {
+   "ul": [
+    "Gemini 4 Carbon: 코딩·복잡한 작업용 최상위 모델로 안내됨",
+    "Project Genie: 상호작용형 월드 모델, Ultra 요금제에서만 제공",
+    "서드파티 에이전트 연결(파일럿): Ultra 요금제 관리자만 사용",
+    "Google Antigravity의 가장 높은 사용 한도와 우선 트래픽"
+   ]
+  },
+  {
+   "p": "Ultra 혜택 도움말에는 YouTube Premium 혜택도 적혀 있지만 '제한적으로 제공'이라는 표현이 붙어 있고, 한국 적용 여부는 확인 시점 공식 페이지에서 확인하지 못했습니다."
+  },
+  {
+   "h2": "누구에게 Ultra가 맞나요?"
+  },
+  {
+   "p": "Ultra는 Flow로 동영상을 대량 생성하거나, Antigravity로 코딩 에이전트를 하루 종일 돌리는 사람에게 맞춰진 요금제입니다. Flow 크레딧만 봐도 Pro 1,000에서 Ultra 10,000으로 10배 차이가 납니다."
+  },
+  {
+   "p": [
+    "일반 문서 작업과 질의응답 위주라면 Pro로도 충분한 경우가 많습니다. Pro와 Plus의 차이는 ",
+    {
+     "text": "제미나이 Plus와 Pro 차이",
+     "url": "/posts/gemini-plus-vs-pro-difference"
+    },
+    " 글을 참고하세요."
+   ]
+  },
+  {
+   "h2": "한도가 모자라면 상위 단계로 가야 하나요?"
+  },
+  {
+   "p": "꼭 그렇지는 않습니다. 구글 고객센터에 따르면 Pro와 Ultra 사용자는 한도에 도달했을 때 AI 크레딧을 사서 Gemini, Flow, Antigravity에서 이어 쓸 수 있습니다. 한 달에 며칠만 한도를 넘는다면 크레딧 추가가 더 쌀 수 있습니다."
+  },
+  {
+   "p": [
+    "Ultra를 공식가보다 싸게 쓰는 방법은 ",
+    {
+     "text": "구글 AI 울트라 싸게 쓰는 법",
+     "url": "/posts/google-ai-ultra-cheaper-ways"
+    },
+    " 글에 정리했습니다."
+   ]
+  },
+  {
+   "h2": "자주 묻는 질문"
+  },
+  {
+   "h3": "Q. Ultra도 가족 공유가 되나요?"
+  },
+  {
+   "p": "비교표상 최대 5명 가족 공유가 포함돼 있습니다. 다만 Flow와 Antigravity는 가족 전체가 한도를 함께 쓴다고 안내됩니다."
+  },
+  {
+   "h3": "Q. 한국에서 Ultra 가입이 되나요?"
+  },
+  {
+   "p": "Gemini 고객센터의 Google AI Pro 및 Ultra 사용 가능 지역 목록에 대한민국이 포함돼 있습니다."
+  },
+  {
+   "h3": "Q. Ultra 무료 체험이 있나요?"
+  },
+  {
+   "p": "확인 시점 공식 페이지에 Ultra 무료 체험 안내는 표시되지 않았습니다."
+  },
+  {
+   "h2": "결론"
+  },
+  {
+   "p": "구글 AI 울트라는 월 119,000원(5배)과 300,000원(20배) 두 단계이고, 차이는 사용량·저장공간·Flow 크레딧입니다. 동영상 생성이나 에이전트 코딩을 매일 대량으로 하지 않는다면 Pro에 AI 크레딧을 더하는 쪽부터 계산해 보세요."
+  }
+ ],
+ "publishedAt": "2026-12-11T09:27:22.710Z"
+}

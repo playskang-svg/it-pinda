@@ -76,7 +76,7 @@ const element = (type: string, children: any[], extra: any = {}) => ({
   ...extra,
 })
 const inline = (parts: Part[] | string): any[] =>
-  (typeof parts === 'string' ? [parts] : parts).map((part) => {
+  (typeof parts === 'string' ? [parts] : (parts as any[]).flat(3)).map((part: Part) => {
     if (typeof part === 'string') return textNode(part)
     if ('b' in part) return textNode(part.b, 1)
     const external = /^https?:/.test(part.url) && !part.url.startsWith('https://it.pinda.kr')
@@ -114,8 +114,14 @@ const toLexical = (blocks: Block[]) => ({
   ),
 })
 
-const findOne = async (collection: any, where: any) =>
-  (await payload.find({ collection, where, limit: 1, depth: 0, draft: true } as any)).docs[0] as any
+const retry = async <T,>(fn: () => Promise<T>, label: string): Promise<T> => {
+  for (let i = 0; ; i++) {
+    try { return await fn() } catch (e) { if (i >= 4) throw e; console.log('retry', label, i + 1, String(e).slice(0, 80)); await new Promise((r) => setTimeout(r, 3000 * (i + 1))) }
+  }
+}
+const findOne = async (collection: any, where: any) => retry(async () =>
+  ((await payload.find({ collection, where, limit: 1, depth: 0, draft: true } as any)).docs[0] ??
+    (await payload.find({ collection, where, limit: 1, depth: 0, draft: false, overrideAccess: true } as any)).docs[0]) as any, 'find')
 
 const categoryIds: Record<string, number> = {}
 for (const [slug, title] of Object.entries(CATEGORY_TITLES)) {
@@ -134,10 +140,29 @@ const productId = async (slug: string) => {
 }
 const serviceId = async (slug: string) => (await findOne('services', { slug: { equals: slug } }))?.id
 
+if (process.env.RELATED_ONLY) {
+  const all = (await payload.find({ collection: 'posts', limit: 5000, depth: 0, draft: false, overrideAccess: true, pagination: false, select: { slug: true, relatedPosts: true } } as any)).docs as any[]
+  const idOf = new Map(all.map((d) => [d.slug, d.id]))
+  let n = 0
+  for (const file of files) {
+    const post: PostFile = JSON.parse(fs.readFileSync(path.join(DIR, file), 'utf8'))
+    const doc = all.find((d) => d.slug === post.slug)
+    if (!doc || (doc.relatedPosts ?? []).length || !(post.related ?? []).length) continue
+    const ids = post.related!.map((s) => idOf.get(s)).filter((x) => x && x !== doc.id)
+    if (!ids.length) continue
+    try { await retry(() => payload.update({ collection: 'posts', id: doc.id, data: { relatedPosts: ids, _status: 'published' }, depth: 0 } as any), 'rel ' + post.slug); n++; console.log('rel', n, post.slug) } catch (e) { console.log('FAILED rel', post.slug) }
+  }
+  console.log('posts related', n, 'total', all.length)
+  process.exit(0)
+}
 const saved: Record<string, { id: number; related: string[] }> = {}
 let done = 0
 for (const file of files) {
   const post: PostFile = JSON.parse(fs.readFileSync(path.join(DIR, file), 'utf8'))
+  if (process.env.SKIP_EXISTING) {
+    const found = await findOne('posts', { slug: { equals: post.slug } })
+    if (found) { saved[post.slug] = { id: found.id, related: post.related ?? [] }; done += 1; continue }
+  }
   const data = {
     title: post.title,
     slug: post.slug,
@@ -153,13 +178,16 @@ for (const file of files) {
     publishedAt: new Date(post.publishedAt).toISOString(),
     _status: 'published',
   }
-  const existing = await findOne('posts', { slug: { equals: post.slug } })
-  const doc: any = existing
-    ? await payload.update({ collection: 'posts', id: existing.id, data, depth: 0 } as any)
-    : await payload.create({ collection: 'posts', data, depth: 0 } as any)
+  let doc: any
+  try { doc = await retry(async () => {
+    const existing = await findOne('posts', { slug: { equals: post.slug } })
+    return existing
+      ? payload.update({ collection: 'posts', id: existing.id, data, depth: 0 } as any)
+      : payload.create({ collection: 'posts', data, depth: 0 } as any)
+  }, post.slug) } catch (e) { console.log('FAILED', post.slug, String(e).slice(0, 120)); continue }
   saved[post.slug] = { id: doc.id, related: post.related ?? [] }
   done += 1
-  if (done % 25 === 0) console.log('saved', done, '/', files.length)
+  console.log('saved', done, '/', files.length, post.slug)
 }
 
 // Second pass: related posts can point at posts saved later in the same run, or already on the site.
@@ -170,7 +198,7 @@ for (const [slug, { id, related }] of Object.entries(saved)) {
     const target = saved[other]?.id ?? (await findOne('posts', { slug: { equals: other } }))?.id
     if (target && target !== id) ids.push(target)
   }
-  if (ids.length) await payload.update({ collection: 'posts', id, data: { relatedPosts: ids, _status: 'published' }, depth: 0 } as any)
+  if (ids.length) await retry(() => payload.update({ collection: 'posts', id, data: { relatedPosts: ids, _status: 'published' }, depth: 0 } as any), 'rel ' + slug)
   void slug
 }
 console.log('posts', done)

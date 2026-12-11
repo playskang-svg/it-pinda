@@ -1,0 +1,169 @@
+{
+ "slug": "wps-office-price",
+ "title": "WPS 오피스 가격: 무료로 되는 것과 Pro 연 US$35.99의 차이",
+ "metaTitle": "WPS 오피스 가격, 무료 vs Pro 차이",
+ "summary": "WPS 오피스는 Writer·Spreadsheet·Presentation과 PDF 읽기가 무료입니다. WPS Pro는 연 US$35.99(월 환산 US$2.99), AI가 붙은 Pro+AI는 연 US$129.99이며 PDF 편집·변환·20GB 클라우드·광고 제거가 붙습니다.",
+ "category": "software",
+ "products": [
+  "wps"
+ ],
+ "related": [
+  "wps-office-cancel",
+  "wps-office-vs-microsoft-365",
+  "microsoft-365-price",
+  "updf-price"
+ ],
+ "sources": [
+  {
+   "label": "WPS Office Subscriptions",
+   "url": "https://www.wps.com/pricing/"
+  },
+  {
+   "label": "WPS Office Free 기능 안내",
+   "url": "https://www.wps.com/office-quick-solution/login-account-issues/what-features-are-included-in-wps-office-free-version"
+  },
+  {
+   "label": "WPS Cloud Storage Policy",
+   "url": "https://www.wps.com/cloud-storage-policy"
+  }
+ ],
+ "verifiedAt": "2026-12-11",
+ "body": [
+  {
+   "p": "WPS 오피스는 문서·스프레드시트·프레젠테이션 작성과 PDF 읽기까지 무료입니다. 유료인 WPS Pro는 wps.com 요금 페이지 기준 1년 US$35.99(월 환산 US$2.99)이고, AI 기능을 더한 요금제는 1년 US$129.99(월 환산 US$10.83)입니다."
+  },
+  {
+   "quote": [
+    "무료: Writer·Spreadsheet·Presentation, PDF 읽기·주석, 클라우드 1GB",
+    "WPS Pro: 1년 US$35.99, PDF 편집·변환, 20GB, 광고 없음",
+    "Pro + AI: 1년 US$129.99"
+   ]
+  },
+  {
+   "h2": "WPS 오피스는 무료로 어디까지 되나요?"
+  },
+  {
+   "p": "WPS 공식 안내는 Writer, Spreadsheet, Presentation을 기간 제한 없이 무료로 쓸 수 있고 DOCX, XLSX, PPTX로 열고 저장할 수 있다고 설명합니다. PDF는 보기와 기본 주석까지 무료입니다."
+  },
+  {
+   "p": "클라우드 저장 정책에 따르면 일반 WPS 계정에는 1GB가 주어집니다. 무료판에는 광고나 후원 콘텐츠가 나올 수 있고, 유료로 올리면 사라진다고 공식 안내에 적혀 있습니다."
+  },
+  {
+   "h2": "WPS Pro는 얼마이고 무엇이 붙나요?"
+  },
+  {
+   "table": {
+    "head": [
+     "요금제",
+     "가격(요금 페이지)",
+     "주요 내용"
+    ],
+    "rows": [
+     [
+      "무료",
+      "US$0",
+      "문서 3종, PDF 읽기·주석, 1GB"
+     ],
+     [
+      "WPS Pro",
+      "1년 US$35.99(월 US$2.99 환산)",
+      "PDF 전체 기능, 문서 변환, 템플릿 무제한, 고급 문자 인식, 전자서명, 20GB, 광고 없음"
+     ],
+     [
+      "WPS Pro + AI",
+      "1년 US$129.99(월 US$10.83 환산)",
+      "Pro 기능 + AI Chat PDF, AI Writer 등"
+     ]
+    ]
+   }
+  },
+  {
+   "p": "금액은 2026년 12월 11일 wps.com/pricing에 표시된 달러 기준입니다. 원화 결제 금액, 세금, 앱 스토어 결제 가격은 확인하지 못했으니 결제 화면에서 보세요."
+  },
+  {
+   "h2": "어떤 사람에게 Pro가 필요한가요?"
+  },
+  {
+   "ul": [
+    "PDF 안의 글자를 직접 고쳐야 하는 사람",
+    "PDF를 워드·엑셀로 자주 바꾸는 사람",
+    "스캔 문서에서 글자를 뽑아야 하는 사람(OCR)",
+    "광고 없이 쓰고 싶은 사람"
+   ]
+  },
+  {
+   "p": "문서 작성만 한다면 무료로 충분합니다. 공식 FAQ도 PDF 기존 텍스트 수정, OCR, 광고 제거를 유료 기능으로 구분합니다."
+  },
+  {
+   "h2": "마이크로소프트 오피스와 비교하면 얼마나 싼가요?"
+  },
+  {
+   "p": [
+    "Microsoft 365 Personal은 연 125,000원입니다. WPS Pro는 연 US$35.99라 환율에 따라 다르지만 훨씬 저렴하고, 문서 작성만 하면 0원입니다. 호환성 차이는 ",
+    {
+     "text": "WPS와 오피스365 비교",
+     "url": "/posts/wps-office-vs-microsoft-365"
+    },
+    "에서 다뤘습니다."
+   ]
+  },
+  {
+   "h2": "더 싸게 쓰는 방법은?"
+  },
+  {
+   "p": [
+    "공유 구독 서비스 겜스고 목록에는 WPS가 ",
+    {
+     "b": "월 환산 400원부터"
+    },
+    " 올라와 있습니다(겜스고 목록 기준, 기간·옵션에 따라 다름). ",
+    "겜스고는 정식 요금제의 자리를 여러 사람이 나눠 쓰거나 판매처가 계정을 발급하는 방식의 공유 구독이라, 서비스 약관과 다를 수 있다는 점은 알고 고르는 편이 좋습니다."
+   ]
+  },
+  {
+   "p": [
+    "공식가 비교는 ",
+    {
+     "text": "WPS 반값 구독",
+     "url": "/half/wps"
+    },
+    "에서 볼 수 있습니다."
+   ]
+  },
+  {
+   "h2": "자주 묻는 질문"
+  },
+  {
+   "h3": "Q. WPS 무료판으로 만든 문서를 MS 오피스에서 열 수 있나요?"
+  },
+  {
+   "p": "DOCX, XLSX, PPTX로 저장할 수 있어 열 수 있습니다. 복잡한 서식은 일부 다르게 보일 수 있으니 중요한 문서는 확인하세요."
+  },
+  {
+   "h3": "Q. 월 결제도 되나요?"
+  },
+  {
+   "p": "요금 페이지 기본 표시는 1년 요금제입니다. 다른 기간 옵션은 요금 페이지 선택 메뉴에서 확인하세요."
+  },
+  {
+   "h3": "Q. 해지는 어디서 하나요?"
+  },
+  {
+   "p": "WPS 계정의 구독 관리 메뉴에서 합니다. 순서는 WPS 해지 방법 글을 참고하세요."
+  },
+  {
+   "h2": "결론"
+  },
+  {
+   "p": [
+    "WPS 오피스는 문서 작성만 하면 무료로 충분하고, PDF 편집과 변환이 필요할 때 Pro(1년 US$35.99)를 고르면 됩니다. 결제 전 무료판으로 자주 쓰는 문서를 열어 보고, 해지 방법은 ",
+    {
+     "text": "WPS 오피스 해지와 삭제",
+     "url": "/posts/wps-office-cancel"
+    },
+    "에서 미리 확인하세요."
+   ]
+  }
+ ],
+ "publishedAt": "2026-12-21T11:12:00.000Z"
+}

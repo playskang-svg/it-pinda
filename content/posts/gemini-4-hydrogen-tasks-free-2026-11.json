@@ -1,0 +1,170 @@
+{
+ "slug": "gemini-4-hydrogen-tasks-free-2026-11",
+ "title": "제미나이 4 하이드로젠 무료 공개와 '작업(Tasks)' 한국 무료 제공(2026년 11월)",
+ "metaTitle": "Gemini 4 Hydrogen 무료, 제미나이 Tasks 한국 무료 제공",
+ "summary": "구글은 2026년 11월 Gemini 4 Hydrogen을 무료 사용자를 포함한 제미나이 앱과 구글 검색에 넣었고, 이 모델로 돌아가는 Gemini의 Tasks를 한국 등 6개국에 무료로 풀었습니다. 전화·결제 대행 같은 고급 기능은 미국 먼저입니다.",
+ "category": "news",
+ "products": [
+  "gemini"
+ ],
+ "services": [
+  "google-ai"
+ ],
+ "related": [
+  "gemini-free-vs-paid-difference",
+  "gemini-plus-vs-pro-difference",
+  "gemini-4-neon-release-2026-11",
+  "gemini-neon-hydrogen-carbon-plan"
+ ],
+ "sources": [
+  {
+   "label": "Google 블로그: Introducing Gemini 4 Hydrogen",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+  },
+  {
+   "label": "Google 블로그: Put Gemini to work for you (Tasks 무료 확대)",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/"
+  },
+  {
+   "label": "Google 블로그: 2026년 11월 AI 발표 모음",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026"
+  },
+  {
+   "label": "Gemini 구독 요금제(대한민국)",
+   "url": "https://gemini.google/kr/subscriptions?hl=ko"
+  }
+ ],
+ "verifiedAt": "2026-12-11",
+ "body": [
+  {
+   "p": "제미나이 무료 사용자도 2026년 11월부터 Gemini 4 Hydrogen을 씁니다. 구글은 11월 16일 Hydrogen을 공개하며 제미나이 앱 모델 메뉴와 구글 검색에 모든 사용자 대상으로 넣었고, 이어 Hydrogen 기반 'Gemini의 Tasks'를 미국, 일본, 한국, 캐나다, 호주, 인도에 무료로 풀었습니다."
+  },
+  {
+   "quote": [
+    "Gemini 4 Hydrogen: 제미나이 앱·구글 검색 모든 사용자 대상",
+    "Tasks in Gemini: 한국 포함 6개국 무료 제공",
+    "전화 걸기·결제 대행 같은 고급 기능과 문자·메일 위임은 미국 먼저"
+   ]
+  },
+  {
+   "h2": "제미나이 4 하이드로젠은 어떤 모델인가요?"
+  },
+  {
+   "p": "구글은 Hydrogen을 빠르고 효율적인 일상 작업용 모델로 소개합니다. 이전 세대 Gemini 3.8 Flash를 대신하는 자리로, 3.8 Flash보다 작업을 2.5배 빨리 끝내고 지어낸 주장은 5분의 1 아래로 줄였다고 밝혔습니다."
+  },
+  {
+   "p": "생각 단계는 low, medium, high(기본), xhigh 네 가지입니다. API 가격은 100만 토큰 전 구간에서 입력 1.5달러, 출력 7.5달러로 고정입니다."
+  },
+  {
+   "p": "같은 날 구글 검색에도 Hydrogen이 적용됐다고 발표했습니다. 별도 구독 없이 검색 화면에서도 새 모델의 답을 보게 되는 셈입니다."
+  },
+  {
+   "h2": "무료와 유료 요금제는 어떻게 갈리나요?"
+  },
+  {
+   "table": {
+    "head": [
+     "요금제(한국)",
+     "월 요금",
+     "Hydrogen",
+     "Tasks"
+    ],
+    "rows": [
+     [
+      "무료",
+      "0원",
+      "모델 메뉴에서 선택",
+      "무료 제공"
+     ],
+     [
+      "Google AI Plus",
+      "7,500원",
+      "주력 모델, 무료의 2배 한도",
+      "더 많이 이용"
+     ],
+     [
+      "Google AI Pro",
+      "공식 페이지 확인",
+      "Neon과 함께 제공",
+      "이용 가능"
+     ],
+     [
+      "Google AI Ultra",
+      "119,000원부터",
+      "최고 한도",
+      "더 많이 이용"
+     ]
+    ]
+   }
+  },
+  {
+   "p": "Plus와 Ultra 금액은 2026년 12월 11일 구글 한국 요금제 페이지 기준입니다. 요금제 FAQ는 구독자에게 Tasks를 더 많이 제공한다고 적고 있어, 무료는 이용 횟수에 제한이 있다고 보는 편이 맞습니다. 구체적인 횟수는 공개되지 않았습니다."
+  },
+  {
+   "h2": "Gemini의 Tasks로 무엇을 맡길 수 있나요?"
+  },
+  {
+   "p": "앱 첫 화면에서 '채팅'을 '작업(Task)'으로 바꾸고 할 일을 말하면, 제미나이가 별도 가상 환경에서 웹을 돌아다니며 처리합니다. 구매처럼 중요한 단계 앞에서는 확인을 받도록 설계됐다고 구글은 설명합니다."
+  },
+  {
+   "ul": [
+    "공과금 고지서를 분석해 요금이 왜 올랐는지 찾기",
+    "여러 상품 비교 후 장바구니 담기",
+    "학교 메일 속 일정을 캘린더에 정리",
+    "미국 한정: 가게에 전화해 예약, Google Pay 결제, 문자·이메일로 일 맡기기"
+   ]
+  },
+  {
+   "p": "한국에서 무료로 풀린 것은 기본 Tasks이고, 전화와 결제 대행, gemini@google.com 메일 전달, 문자 위임은 미국부터 시작한다고 명시돼 있습니다."
+  },
+  {
+   "h2": "그래서 내 구글 AI 구독은 어떻게 하면 되나요?"
+  },
+  {
+   "p": "가격 변화는 없고 무료 범위가 넓어졌습니다. 가벼운 질문과 간단한 작업 위임이 대부분이라면 무료로 충분한지 먼저 써 볼 이유가 생겼습니다."
+  },
+  {
+   "p": [
+    "저장공간이 필요해서 구독하는 경우라면 Plus(400GB)로 내리는 것도 방법입니다. 요금제별 차이는 ",
+    {
+     "text": "제미나이 무료와 유료 차이",
+     "url": "/posts/gemini-free-vs-paid-difference"
+    },
+    ", ",
+    {
+     "text": "Plus vs Pro 차이",
+     "url": "/posts/gemini-plus-vs-pro-difference"
+    },
+    "에 정리했습니다."
+   ]
+  },
+  {
+   "h2": "자주 묻는 질문"
+  },
+  {
+   "h3": "Q. 한국에서도 Tasks를 무료로 쓸 수 있나요?"
+  },
+  {
+   "p": "A. 구글 공식 블로그는 미국, 일본, 한국, 캐나다, 호주, 인도에 무료로 순차 제공한다고 밝혔습니다. 계정에 따라 늦게 보일 수 있습니다."
+  },
+  {
+   "h3": "Q. Hydrogen은 Plus 요금제 전용 아닌가요?"
+  },
+  {
+   "p": "A. 요금제 페이지에서 Plus의 주력 모델로 표시되지만, 발표문은 모든 사용자에게 제미나이 앱 모델 메뉴와 검색에서 제공한다고 밝혔습니다. 유료 요금제는 사용 한도가 더 높습니다."
+  },
+  {
+   "h3": "Q. 제미나이가 마음대로 결제하지는 않나요?"
+  },
+  {
+   "p": "A. 구매 버튼을 누르기 전에 확인이나 사전 승인을 받도록 설계됐고, 지출 한도를 미리 정할 수 있다고 안내합니다. 결제 대행은 현재 미국 기능입니다."
+  },
+  {
+   "h2": "결론"
+  },
+  {
+   "p": "2026년 11월 구글은 Gemini 4 Hydrogen과 Tasks를 한국 무료 사용자에게까지 열었고 요금은 그대로입니다. 유료 구독 중이라면 무료로 되는 일과 겹치지 않는지 한 번 확인해 보세요."
+  }
+ ],
+ "publishedAt": "2027-01-06T05:27:00.000Z"
+}

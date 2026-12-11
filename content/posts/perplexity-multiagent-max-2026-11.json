@@ -1,0 +1,150 @@
+{
+ "slug": "perplexity-multiagent-max-2026-11",
+ "title": "퍼플렉시티 멀티에이전트 출시(2026년 11월 17일): Max 구독자 전용, 11월 24일 모바일 확대",
+ "metaTitle": "퍼플렉시티 Multiagent, Max 요금제 전용 기능 정리",
+ "summary": "퍼플렉시티는 2026년 11월 17일 Computer에 에이전트 최대 16개를 함께 돌리는 Multiagent 노력 단계를 내놓았고, 11월 24일 변경 로그에서 iOS, 안드로이드, 맥 앱과 Enterprise Max까지 넓혔습니다. Pro 요금제는 대상이 아닙니다.",
+ "category": "news",
+ "products": [
+  "perplexity_ai"
+ ],
+ "services": [],
+ "related": [
+  "perplexity-pro-vs-max",
+  "perplexity-price-2026",
+  "perplexity-free-vs-pro",
+  "claude-fable-5-2-release-2026-11"
+ ],
+ "sources": [
+  {
+   "label": "Perplexity 블로그: Introducing Computer's Multiagent effort level (2026년 11월 17일)",
+   "url": "https://www.perplexity.ai/hub/blog/introducing-computer-multiagent"
+  },
+  {
+   "label": "Perplexity 변경 로그: Multiagent, Teammates & Chrome (2026년 11월 24일)",
+   "url": "https://www.perplexity.ai/changelog/multiagent-teammates-on-mobile-and-chrome-extension"
+  }
+ ],
+ "verifiedAt": "2026-12-11",
+ "body": [
+  {
+   "p": "퍼플렉시티의 새 Multiagent 기능은 Perplexity Max와 Enterprise Max 구독자만 씁니다. 2026년 11월 17일 웹에서 Max 구독자 대상으로 처음 나왔고, 11월 24일 변경 로그에서 iOS, 안드로이드, 맥 앱과 Enterprise Max로 범위가 넓어졌습니다."
+  },
+  {
+   "quote": [
+    "11월 17일 Multiagent 공개(웹, Max)",
+    "11월 24일 iOS·안드로이드·맥과 Enterprise Max로 확대",
+    "최대 16개 에이전트가 서로 다른 최신 모델로 동시에 작업"
+   ]
+  },
+  {
+   "h2": "퍼플렉시티 멀티에이전트는 무엇인가요?"
+  },
+  {
+   "p": "Multiagent는 퍼플렉시티의 작업 에이전트 Computer에서 고르는 노력(effort) 단계 가운데 Ultra보다 위에 놓인 단계입니다. 대표 에이전트가 큰 일을 쪼개 최대 16개 에이전트에 나눠 주고, 각 에이전트는 서로 다른 최신 모델로 동시에 일하면서 발견한 내용을 직접 공유하고 서로의 작업을 검토한 뒤 결과물 하나로 묶습니다."
+  },
+  {
+   "p": "작업이 도는 동안 에이전트 패널을 열면 각 에이전트가 무엇을 하는지 볼 수 있습니다. 엔터프라이즈 관리자는 조직 설정에서 역할별 최대 노력 단계로 Multiagent를 켤 수 있습니다."
+  },
+  {
+   "p": "11월 17일 블로그는 Multiagent가 Ultra와 같은 대표 모델을 쓰되, 에이전트들이 대표에게만 보고하지 않고 서로 직접 결과를 주고받는 점이 다르다고 설명합니다. 그만큼 서로 얽힌 부분이 많은 과제에서 빠진 부분을 서로 잡아 주도록 한 구조입니다."
+  },
+  {
+   "h2": "Ultra, Multiagent, Model Council은 어떻게 다른가요?"
+  },
+  {
+   "table": {
+    "head": [
+     "선택지",
+     "일하는 방식",
+     "맞는 작업"
+    ],
+    "rows": [
+     [
+      "Ultra",
+      "대표 에이전트가 일부를 맡기고 보고만 받음",
+      "여러 접근을 시험해야 하는 열린 문제"
+     ],
+     [
+      "Multiagent",
+      "같은 대표 모델 아래 에이전트끼리 직접 공유·교차 검토",
+      "서로 얽힌 큰 과제를 나눠 동시에 처리"
+     ],
+     [
+      "Model Council",
+      "여러 모델이 같은 질문을 따로 조사한 뒤 합침",
+      "독립적인 여러 의견이 필요한 판단"
+     ]
+    ]
+   }
+  },
+  {
+   "p": "퍼플렉시티는 미국 대형 은행 20곳의 연차 보고서 위험 요인을 작년과 비교하거나, 데이터룸 안의 계약서와 재무 자료를 동시에 검토해 위험 메모를 만드는 일을 예로 들었습니다."
+  },
+  {
+   "h2": "11월 24일에는 무엇이 더 바뀌었나요?"
+  },
+  {
+   "ul": [
+    "Multiagent를 웹, iOS, 안드로이드, 맥에서 사용",
+    "팀원(Teammates)에게 iOS, 안드로이드, 카플레이에서 음성으로 전화해 일을 맡기기(Max 구독자)",
+    "크롬 확장으로 로그인된 사이트에서 Computer가 작업 마무리",
+    "맥 앱 속도 개선과 Multiagent 선택 추가"
+   ]
+  },
+  {
+   "p": "팀원 음성 호출은 Max 구독자에게 제공되고, 일부 엔터프라이즈 조직에서는 베타로 운영됩니다."
+  },
+  {
+   "h2": "그래서 Pro에서 Max로 올려야 하나요?"
+  },
+  {
+   "p": "Multiagent는 요금 인상이 아니라 Max 요금제에 붙은 기능 추가입니다. Pro 구독자가 이 기능을 쓰려면 Max로 올려야 하므로, 많은 문서를 한꺼번에 비교하는 큰 조사 작업이 자주 있는지가 판단 기준입니다."
+  },
+  {
+   "p": "일상 검색과 요약 위주라면 Pro로 충분한 경우가 많습니다. 기업 실사나 시장 조사처럼 여러 자료를 동시에 맞춰 봐야 하는 일이 매주 있다면 Max의 가치가 커집니다. 업무용이라면 Enterprise Max 좌석도 함께 비교해 보세요."
+  },
+  {
+   "p": [
+    "요금 차이는 ",
+    {
+     "text": "퍼플렉시티 Pro vs Max",
+     "url": "/posts/perplexity-pro-vs-max"
+    },
+    ", 전체 가격은 ",
+    {
+     "text": "퍼플렉시티 가격 2026",
+     "url": "/posts/perplexity-price-2026"
+    },
+    "에 정리했습니다."
+   ]
+  },
+  {
+   "h2": "자주 묻는 질문"
+  },
+  {
+   "h3": "Q. Perplexity Pro에서도 Multiagent를 쓸 수 있나요?"
+  },
+  {
+   "p": "A. 공식 변경 로그는 Perplexity Max와 Enterprise Max 구독자 대상이라고 밝혔습니다. Pro는 대상에 없습니다."
+  },
+  {
+   "h3": "Q. 에이전트는 몇 개까지 동시에 돌아가나요?"
+  },
+  {
+   "p": "A. 대표 에이전트가 최대 16개 에이전트에 일을 나눠 줍니다."
+  },
+  {
+   "h3": "Q. 모바일 앱에서도 되나요?"
+  },
+  {
+   "p": "A. 11월 24일부터 웹, iOS, 안드로이드, 맥에서 쓸 수 있다고 안내합니다."
+  },
+  {
+   "h2": "결론"
+  },
+  {
+   "p": "2026년 11월 나온 퍼플렉시티 Multiagent는 요금 변화 없이 Max 요금제의 쓰임새를 넓힌 기능입니다. Pro 구독자라면 한 달에 여러 문서를 동시에 비교하는 큰 작업이 몇 번인지 세어 보고 Max 전환을 판단하세요."
+  }
+ ],
+ "publishedAt": "2027-01-04T08:51:00.000Z"
+}

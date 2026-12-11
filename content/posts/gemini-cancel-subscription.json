@@ -1,0 +1,166 @@
+{
+ "slug": "gemini-cancel-subscription",
+ "title": "제미나이 해지 방법, 웹·안드로이드·아이폰 결제별로 다른 곳에서 취소",
+ "metaTitle": "제미나이 해지 방법: Google One 멤버십 취소 3단계와 주의점",
+ "summary": "제미나이 유료 해지는 Gemini 설정의 '구독 관리'나 Google One 설정에서 '멤버십 취소'를 누르면 됩니다. 아이폰 결제는 App Store에서 취소해야 하고, 남은 기간은 계속 쓸 수 있습니다.",
+ "category": "cancel",
+ "products": [
+  "gemini"
+ ],
+ "services": [
+  "google-ai"
+ ],
+ "related": [
+  "gemini-refund-policy",
+  "gemini-pro-monthly-vs-annual",
+  "subscription-cancel-checklist",
+  "google-one-storage-vs-ai-plan"
+ ],
+ "sources": [
+  {
+   "label": "Gemini 고객센터, Google AI 요금제 관리",
+   "url": "https://support.google.com/gemini/answer/14517446"
+  },
+  {
+   "label": "Google One 고객센터, 멤버십 취소",
+   "url": "https://support.google.com/googleone/answer/9056360"
+  },
+  {
+   "label": "Google One 고객센터, 요금제 변경",
+   "url": "https://support.google.com/googleone/answer/9003633"
+  }
+ ],
+ "verifiedAt": "2026-12-11",
+ "body": [
+  {
+   "p": "제미나이 해지는 gemini.google.com 설정의 '구독 관리'에서 Google One으로 넘어가 '멤버십 취소'를 누르면 끝납니다. 2026년 12월 11일 구글 고객센터 기준, 취소해도 이번 결제 주기가 끝날 때까지는 유료 기능과 저장공간을 계속 쓸 수 있습니다."
+  },
+  {
+   "quote": [
+    "웹·안드로이드 결제: Google One 설정에서 멤버십 취소",
+    "아이폰·아이패드 결제: App Store 구독에서 취소",
+    "15GB를 넘게 쓰고 있으면 해지 전에 정리 필요"
+   ]
+  },
+  {
+   "h2": "제미나이 해지는 어디서 하나요?"
+  },
+  {
+   "p": "제미나이 유료 요금제(Google AI Plus·Pro·Ultra)는 Google One 멤버십으로 결제되기 때문에, 해지도 Google One에서 처리합니다. Gemini 앱 안에는 Google One으로 연결되는 버튼만 있습니다."
+  },
+  {
+   "h3": "Gemini 웹에서 해지하기"
+  },
+  {
+   "ol": [
+    "gemini.google.com에 접속합니다.",
+    "하단 설정에서 '구독 관리'를 클릭합니다.",
+    "열린 Google One 설정에서 '멤버십 취소'를 누르고 다시 '취소'로 확인합니다."
+   ]
+  },
+  {
+   "h3": "Google One에서 바로 해지하기"
+  },
+  {
+   "ol": [
+    "컴퓨터에서 one.google.com에 접속합니다.",
+    "설정에서 '멤버십 취소'를 클릭합니다.",
+    "확인 화면에서 '멤버십 취소'를 한 번 더 누르면 완료 메시지가 뜹니다."
+   ]
+  },
+  {
+   "h2": "결제한 곳에 따라 해지 위치가 다른가요?"
+  },
+  {
+   "table": {
+    "head": [
+     "결제 경로",
+     "해지하는 곳",
+     "비고"
+    ],
+    "rows": [
+     [
+      "웹(Google One)",
+      "one.google.com 설정",
+      "가장 일반적"
+     ],
+     [
+      "안드로이드 Play",
+      "Google One 또는 Play 구독",
+      "Play 환불 정책 적용"
+     ],
+     [
+      "아이폰 App Store",
+      "App Store 구독 메뉴",
+      "구글 앱에서는 변경 불가"
+     ],
+     [
+      "통신사 등 제휴",
+      "제휴사 웹·앱",
+      "제휴사 안내 따름"
+     ]
+    ]
+   }
+  },
+  {
+   "p": "아이폰이나 아이패드에서 App Store로 가입했다면 App Store 앱에서 이름을 누른 뒤 '구독', 'Google One', '구독 취소' 순서로 진행합니다. 구글 고객센터는 App Store로 가입한 경우 다른 기기에서도 App Store를 통해서만 변경할 수 있다고 안내합니다."
+  },
+  {
+   "h2": "해지하면 무엇이 사라지나요?"
+  },
+  {
+   "p": "구글 안내에 따르면 AI Pro가 종료되면 Pro 모델로 새 채팅 시작, Pro로 만든 채팅 이어가기, Pro 전용 기능을 쓸 수 없게 됩니다. Gmail·Docs의 Gemini, 확장 스토리지, 회원 혜택도 함께 끝납니다."
+  },
+  {
+   "p": "가장 조심할 부분은 저장공간입니다. 해지 후 기본 15GB를 넘게 쓰고 있으면 Gmail 메일 수신이 막히고, 드라이브 업로드와 구글 포토 백업이 멈춥니다. 파일은 지워지지 않지만 새 파일을 저장할 수 없습니다."
+  },
+  {
+   "h2": "완전히 해지하지 않고 낮추는 방법은 있나요?"
+  },
+  {
+   "p": [
+    "Google One 설정의 '멤버십 요금제 변경'에서 다운그레이드를 고르면 다음 결제 주기부터 낮은 요금제가 적용됩니다. 예를 들어 Pro에서 Plus(월 7,500원)로 내리면 AI 기능 일부와 400GB는 유지됩니다. 요금제별 차이는 ",
+    {
+     "text": "제미나이 Plus와 Pro 차이",
+     "url": "/posts/gemini-plus-vs-pro-difference"
+    },
+    " 글을 참고하세요."
+   ]
+  },
+  {
+   "h2": "자주 묻는 질문"
+  },
+  {
+   "h3": "Q. 해지하면 바로 기능이 꺼지나요?"
+  },
+  {
+   "p": "아닙니다. 이번 결제 주기가 끝날 때까지 쓸 수 있고, 그 뒤에 종료됩니다."
+  },
+  {
+   "h3": "Q. 해지했는데 다음 달에도 결제됐어요."
+  },
+  {
+   "p": "다른 Google 계정이나 App Store로 결제된 구독이 있는지 확인하세요. 구글은 여러 계정에 로그인한 경우 다른 계정에서 구매했을 수 있다고 안내합니다."
+  },
+  {
+   "h3": "Q. 해지 후 채팅 기록도 지워지나요?"
+  },
+  {
+   "p": "구독 취소만으로 채팅 기록이 삭제된다는 안내는 없습니다. 다만 Pro로 만든 채팅은 이어서 쓸 수 없습니다."
+  },
+  {
+   "h2": "결론"
+  },
+  {
+   "p": [
+    "제미나이 해지는 결제한 곳(Google One, Play, App Store)에서 멤버십을 취소하는 것으로 끝나고, 남은 기간은 계속 쓸 수 있습니다. 해지 전 저장공간이 15GB를 넘는지부터 확인하세요. 환불 가능 여부는 ",
+    {
+     "text": "제미나이 환불 규정",
+     "url": "/posts/gemini-refund-policy"
+    },
+    " 글에서 이어서 볼 수 있습니다."
+   ]
+  }
+ ],
+ "publishedAt": "2026-12-11T09:26:22.699Z"
+}

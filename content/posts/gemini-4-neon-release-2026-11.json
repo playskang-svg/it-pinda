@@ -1,0 +1,173 @@
+{
+ "slug": "gemini-4-neon-release-2026-11",
+ "title": "제미나이 4 네온(Gemini 4 Neon) 출시: 2026년 11월 18일, 구글 AI 프로 구독자부터",
+ "metaTitle": "Gemini 4 Neon 출시, 구글 AI 프로·울트라에서 쓰는 법",
+ "summary": "구글은 2026년 11월 18일 Gemini 4 Neon을 발표하고 Google AI Pro·Ultra 구독자의 제미나이 앱과 Antigravity에 넣었습니다. API 가격은 입력 100만 토큰당 3달러, 출력 15달러입니다. 무료·Plus 요금제의 앱 모델 목록에는 없습니다.",
+ "category": "news",
+ "products": [
+  "gemini"
+ ],
+ "services": [
+  "google-ai"
+ ],
+ "related": [
+  "gemini-neon-hydrogen-carbon-plan",
+  "gemini-plus-vs-pro-difference",
+  "gemini-4-carbon-release-2026-11",
+  "gemini-4-hydrogen-tasks-free-2026-11"
+ ],
+ "sources": [
+  {
+   "label": "Google 블로그: Introducing Gemini 4 Neon",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+  },
+  {
+   "label": "Google 블로그: 2026년 11월 AI 발표 모음",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026"
+  },
+  {
+   "label": "Gemini 구독 요금제(대한민국)",
+   "url": "https://gemini.google/kr/subscriptions?hl=ko"
+  }
+ ],
+ "verifiedAt": "2026-12-11",
+ "body": [
+  {
+   "p": "Gemini 4 Neon은 2026년 11월 18일 구글이 발표한 새 모델로, Google AI Pro와 Ultra 구독자가 제미나이 앱 모델 메뉴에서 고를 수 있습니다. 2026년 12월 11일 확인한 한국 요금제 페이지에서도 Neon은 'Google AI Pro' 칸에 붙어 있고, 요금 자체는 바뀌지 않았습니다."
+  },
+  {
+   "quote": [
+    "11월 18일 발표, 제미나이 앱은 Pro·Ultra 구독자 대상",
+    "API 가격: 입력 100만 토큰당 3달러, 출력 15달러, 컨텍스트 100만 토큰",
+    "무료·Plus 앱에는 없음, 요금제 가격 변동 없음"
+   ]
+  },
+  {
+   "h2": "제미나이 4 네온은 어떤 모델인가요?"
+  },
+  {
+   "p": "구글은 Neon을 최상위 수준의 추론을 빠르게 끝내는 모델로 소개합니다. 가장 어려운 장기 작업은 Carbon, 빠른 일상 작업은 Hydrogen이 맡고, Neon은 그 사이에서 깊이와 효율의 균형을 잡는 자리입니다."
+  },
+  {
+   "p": "공식 발표 기준 Neon은 기본 high 설정에서 Carbon보다 작업당 비용이 32% 낮고, Artificial Analysis 지능 지수 61점(xhigh 설정)으로 전체 3위에 올랐습니다. 순위와 점수는 발표 시점 수치입니다."
+  },
+  {
+   "p": "컨텍스트는 100만 토큰이라 긴 PDF, 스프레드시트, 차트를 한 번에 넣고 보고서로 정리하는 일에 맞춰져 있습니다."
+  },
+  {
+   "h2": "어떤 구글 AI 요금제에서 쓸 수 있나요?"
+  },
+  {
+   "table": {
+    "head": [
+     "요금제(한국)",
+     "월 요금",
+     "제미나이 앱 주력 모델"
+    ],
+    "rows": [
+     [
+      "무료",
+      "0원",
+      "Auto 모델 선택"
+     ],
+     [
+      "Google AI Plus",
+      "7,500원",
+      "Gemini 4 Hydrogen"
+     ],
+     [
+      "Google AI Pro",
+      "공식 페이지 확인",
+      "Gemini 4 Neon"
+     ],
+     [
+      "Google AI Ultra",
+      "119,000원부터",
+      "Gemini 4 Carbon·Neon 최고 한도"
+     ]
+    ]
+   }
+  },
+  {
+   "p": "Plus와 Ultra 가격은 2026년 12월 11일 구글 한국 요금제 페이지 기준입니다. Pro의 원화 금액은 확인 시점 화면에서 따로 표시되지 않아 비웠으니 결제 전에 Google One에서 확인하세요."
+  },
+  {
+   "p": [
+    "요금제별 모델 차이는 ",
+    {
+     "text": "제미나이 네온·하이드로젠·카본 요금제 정리",
+     "url": "/posts/gemini-neon-hydrogen-carbon-plan"
+    },
+    "에 더 자세히 있습니다."
+   ]
+  },
+  {
+   "h2": "프로 구독자는 무엇이 달라지나요?"
+  },
+  {
+   "ul": [
+    "제미나이 앱: 모델 메뉴에서 Gemini 4 Neon 선택",
+    "Gemini의 Tasks: Neon으로 실행돼 더 빠르고 사용량을 덜 쓴다고 안내",
+    "Google Antigravity: 유료 Pro·Ultra 구독자가 Neon 사용",
+    "AI Studio: Pro·Ultra 구독자 체험 가능"
+   ]
+  },
+  {
+   "p": "구글은 앱 속 Neon이 엑셀, PDF, 사진 같은 업로드 파일을 더 정확히 읽고, 가격 비교처럼 최신 정보가 필요한 조사에 웹 출처를 자주 붙인다고 설명합니다. 공과금이 왜 올랐는지 고지서를 분석하는 작업도 예로 들었습니다."
+  },
+  {
+   "h2": "그래서 구글 AI 구독을 바꿔야 하나요?"
+  },
+  {
+   "p": "가격은 그대로이고 Pro에 붙는 모델이 좋아진 업데이트입니다. 지금 Pro를 쓰고 있다면 따로 할 일이 없고, Plus 사용자라면 앱에서 Neon을 쓰려면 Pro로 올려야 합니다."
+  },
+  {
+   "p": [
+    "Plus와 Pro 사이에서 고민이라면 ",
+    {
+     "text": "제미나이 Plus vs Pro 차이",
+     "url": "/posts/gemini-plus-vs-pro-difference"
+    },
+    "를 보고, 같은 달 나온 ",
+    {
+     "text": "Gemini 4 Carbon",
+     "url": "/posts/gemini-4-carbon-release-2026-11"
+    },
+    "과 ",
+    {
+     "text": "Gemini 4 Hydrogen",
+     "url": "/posts/gemini-4-hydrogen-tasks-free-2026-11"
+    },
+    " 소식과 함께 비교해 보세요."
+   ]
+  },
+  {
+   "h2": "자주 묻는 질문"
+  },
+  {
+   "h3": "Q. 무료 사용자는 Neon을 쓸 수 없나요?"
+  },
+  {
+   "p": "A. 제미나이 앱의 Neon 선택은 Pro와 Ultra 구독자 대상입니다. 개발자는 Gemini API 유료 등급에서 쓸 수 있습니다."
+  },
+  {
+   "h3": "Q. Neon API 가격은 얼마인가요?"
+  },
+  {
+   "p": "A. 입력 100만 토큰당 3달러, 캐시 입력 0.15달러, 출력 15달러이며 컨텍스트는 100만 토큰입니다."
+  },
+  {
+   "h3": "Q. Neon과 Carbon 중 무엇이 더 좋은가요?"
+  },
+  {
+   "p": "A. 구글은 가장 어려운 장기 작업에는 Carbon, 자주 하는 복잡한 작업을 빠르고 싸게 처리할 때는 Neon을 권합니다."
+  },
+  {
+   "h2": "결론"
+  },
+  {
+   "p": "2026년 11월 18일 나온 Gemini 4 Neon은 Google AI Pro 구독료를 올리지 않고 붙은 새 주력 모델입니다. Pro 구독자는 앱 모델 메뉴에서 Neon을 골라 보고, Plus 사용자는 Neon이 꼭 필요한 작업이 있는지부터 따져 보세요."
+  }
+ ],
+ "publishedAt": "2027-01-08T09:47:00.000Z"
+}

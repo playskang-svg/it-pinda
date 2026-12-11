@@ -1,0 +1,197 @@
+{
+ "slug": "plex-remote-watch-pass",
+ "title": "Plex Remote Watch Pass란? Plex Pass와 차이·가격 정리",
+ "metaTitle": "Plex 리모트 워치 패스 월 $2.99, Plex Pass와 차이",
+ "summary": "Remote Watch Pass는 집 밖 원격 재생만 여는 Plex 구독으로 월 $2.99, 연 $29.99(2026년 6월 이후 정가)입니다. 다운로드·인트로 건너뛰기까지 쓰려면 Plex Pass가 필요합니다.",
+ "category": "ott",
+ "products": [
+  "plex"
+ ],
+ "related": [
+  "plex-free-vs-plex-pass",
+  "plex-pass-cancel-refund",
+  "plex-pass-price"
+ ],
+ "sources": [
+  {
+   "label": "Plex 요금제 비교(Plans)",
+   "url": "https://www.plex.tv/plans/"
+  },
+  {
+   "label": "Plex 블로그: 2026년 평생 패스 가격 변경",
+   "url": "https://www.plex.tv/blog/new-lifetime-plex-pass-pricing/"
+  },
+  {
+   "label": "Plex 블로그: 2025년 Plex Pass 가격 인상",
+   "url": "https://www.plex.tv/blog/important-2025-plex-updates/"
+  }
+ ],
+ "verifiedAt": "2026-12-11",
+ "body": [
+  {
+   "p": "Plex Remote Watch Pass는 집 밖에서 개인 서버의 영상을 볼 수 있게 해 주는 원격 재생 전용 구독입니다. 2026년 12월 11일 Plex 요금제 FAQ 기준 정가는 월 $2.99, 연 $29.99입니다."
+  },
+  {
+   "quote": [
+    "Remote Watch Pass: 원격 재생만, 월 $2.99",
+    "Plex Pass: 원격 재생 + 다운로드·건너뛰기 등 전체, 월 $6.99",
+    "서버 주인이 Plex Pass면 초대받은 사람은 둘 다 필요 없음"
+   ]
+  },
+  {
+   "h2": "Remote Watch Pass는 무엇을 해 주나요?"
+  },
+  {
+   "p": "Plex FAQ는 Remote Watch Pass를 \"접근 권한이 있는 어떤 Plex Media Server에서든 개인 콘텐츠를 원격으로 재생할 수 있게 하는 것, 그게 전부\"라고 설명합니다. 가족이나 친구 서버를 집 밖에서 보려는 사람을 위한 구독입니다."
+  },
+  {
+   "p": "원격 재생 유료화는 영화·TV 같은 영상에만 적용됩니다. Plexamp로 듣는 음악과 Plex Photos 사진은 원격 재생 구독 없이도 영향을 받지 않는다고 안내합니다."
+  },
+  {
+   "h2": "Remote Watch Pass 가격은 얼마인가요?"
+  },
+  {
+   "table": {
+    "head": [
+     "구분",
+     "월간",
+     "연간"
+    ],
+    "rows": [
+     [
+      "출시 기념가(2026년 6월 1일 전 결제분)",
+      "$1.99",
+      "$19.99"
+     ],
+     [
+      "정가(2026년 6월 1일 이후)",
+      "$2.99",
+      "$29.99"
+     ]
+    ]
+   }
+  },
+  {
+   "p": "Plex FAQ에 따르면 출시 기념가로 시작한 사람도 2026년 6월 1일 이후 갱신부터는 정가로 바뀝니다. 평생 결제 옵션은 Remote Watch Pass에 없습니다."
+  },
+  {
+   "h2": "Remote Watch Pass와 Plex Pass는 어떻게 다른가요?"
+  },
+  {
+   "table": {
+    "head": [
+     "항목",
+     "Remote Watch Pass",
+     "Plex Pass"
+    ],
+    "rows": [
+     [
+      "원격 영상 재생",
+      "가능",
+      "가능"
+     ],
+     [
+      "다운로드",
+      "불가",
+      "가능"
+     ],
+     [
+      "인트로·크레딧 건너뛰기",
+      "불가",
+      "가능"
+     ],
+     [
+      "내 서버 이용자 무료 원격 재생",
+      "불가",
+      "가능"
+     ],
+     [
+      "월 가격",
+      "$2.99",
+      "$6.99"
+     ],
+     [
+      "선물하기",
+      "불가",
+      "가능"
+     ]
+    ]
+   }
+  },
+  {
+   "p": "Plex Pass 월·연 가격($6.99, $69.99)은 Plex 공식 블로그의 2025년 가격 공지 기준입니다. Plex Pass는 서버 주인에게 있으면 그 서버에 접속하는 모든 사람의 원격 재생을 열어 준다는 점이 가장 큰 차이입니다."
+  },
+  {
+   "h2": "둘 다 사야 하나요?"
+  },
+  {
+   "p": "필요 없습니다. Plex FAQ는 원격 재생에 다음 셋 중 하나만 있으면 된다고 정리합니다."
+  },
+  {
+   "ol": [
+    "접속하는 서버의 관리자 계정에 Plex Pass가 있다",
+    "내 계정에 Plex Pass가 있다",
+    "내 계정에 Remote Watch Pass가 있다"
+   ]
+  },
+  {
+   "p": "그래서 서버 주인이 이미 Plex Pass를 쓰고 있다면, 초대받은 가족은 따로 결제할 이유가 없습니다. 반대로 서버 주인이 무료라면 보는 사람이 Remote Watch Pass를 사는 방식이 가장 저렴합니다."
+  },
+  {
+   "h2": "Remote Watch Pass에서 Plex Pass로 바로 올릴 수 있나요?"
+  },
+  {
+   "p": "출시 시점 FAQ 기준으로는 바로 올리는 기능이 없습니다. Remote Watch Pass 갱신을 끄고 만료된 뒤 Plex Pass를 새로 시작하라고 안내합니다. Remote Watch Pass는 다른 사람에게 선물할 수도 없습니다."
+  },
+  {
+   "p": [
+    [
+     "예전에 모바일 앱 1회 활성화 비용을 냈던 사람은 같은 스토어 계정으로 Remote Watch Pass를 시작하면 연장 체험을 준다고 안내합니다. 해지 방법은 ",
+     {
+      "text": "Plex Pass 해지 방법",
+      "url": "/posts/plex-pass-cancel-refund"
+     },
+     "과 같은 계정 페이지를 씁니다."
+    ]
+   ]
+  },
+  {
+   "p": [
+    "Plex 공유 구독은 겜스고 목록 기준 월 환산 7,320원부터입니다(기간·옵션에 따라 다름). 겜스고는 정식 요금제 자리를 여러 명이 나눠 쓰는 방식이라 Plex 이용약관과 다를 수 있습니다. ",
+    {
+     "text": "Plex 공식가와 공유 구독가 비교",
+     "url": "/half/plex"
+    },
+    "에서 차이를 먼저 확인해 보세요."
+   ]
+  },
+  {
+   "h2": "자주 묻는 질문"
+  },
+  {
+   "h3": "Q. Remote Watch Pass로 다운로드도 되나요?"
+  },
+  {
+   "p": "A. 되지 않습니다. 다운로드는 Plex Pass 기능입니다."
+  },
+  {
+   "h3": "Q. 서버 주인이 아니어도 Plex Pass가 의미 있나요?"
+  },
+  {
+   "p": "A. 있습니다. 접근 가능한 서버의 원격 재생과 건너뛰기 같은 재생 기능을 쓸 수 있습니다."
+  },
+  {
+   "h3": "Q. 음악만 들으면 구독이 필요한가요?"
+  },
+  {
+   "p": "A. Plexamp 음악 재생은 원격 재생 유료화 대상이 아닙니다."
+  },
+  {
+   "h2": "결론"
+  },
+  {
+   "p": "집 밖에서 남의 서버 영상만 보면 Remote Watch Pass, 내 서버를 가족과 나누거나 다운로드가 필요하면 Plex Pass가 맞습니다. 먼저 서버 주인이 Plex Pass를 쓰는지 확인해 보세요."
+  }
+ ],
+ "publishedAt": "2027-01-08T00:31:00.000Z"
+}

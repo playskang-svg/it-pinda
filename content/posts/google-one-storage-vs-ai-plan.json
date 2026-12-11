@@ -1,0 +1,185 @@
+{
+ "slug": "google-one-storage-vs-ai-plan",
+ "title": "구글 원 저장공간과 제미나이, 100GB부터 30TB까지 요금제별 정리",
+ "metaTitle": "구글 원 저장공간 포함: AI Plus 400GB·2TB, Pro 5TB, Ultra 20TB",
+ "summary": "Google AI 요금제에는 구글 원 저장공간이 포함됩니다. Plus 400GB(7,500원)·2TB(11,900원), Pro 5TB(29,000원), Ultra 20TB·30TB이고, 저장공간만 필요하면 Basic 100GB 월 2,400원도 있습니다.",
+ "category": "ai",
+ "products": [
+  "gemini"
+ ],
+ "services": [
+  "google-ai"
+ ],
+ "related": [
+  "gemini-plus-vs-pro-difference",
+  "gemini-family-sharing",
+  "gemini-cancel-subscription",
+  "google-ai-pricing"
+ ],
+ "sources": [
+  {
+   "label": "Google One 요금제 선택",
+   "url": "https://one.google.com/about/plans"
+  },
+  {
+   "label": "Google One, Google AI 요금제 안내",
+   "url": "https://one.google.com/about/google-ai-plans/"
+  },
+  {
+   "label": "Google One 고객센터, 요금제 변경",
+   "url": "https://support.google.com/googleone/answer/9003633"
+  },
+  {
+   "label": "Google One 고객센터, 멤버십 취소",
+   "url": "https://support.google.com/googleone/answer/9056360"
+  }
+ ],
+ "verifiedAt": "2026-12-11",
+ "body": [
+  {
+   "p": "제미나이 유료 요금제에는 구글 원(Google One) 저장공간이 함께 들어 있습니다. 2026년 12월 11일 Google One 요금제 페이지 기준 AI Plus는 400GB(월 7,500원)와 2TB(월 11,900원), AI Pro는 5TB(월 29,000원)입니다."
+  },
+  {
+   "quote": [
+    "저장공간만: Basic 100GB 월 2,400원, Standard 200GB 월 3,700원",
+    "AI 포함: Plus 400GB·2TB, Pro 5TB, Ultra 20TB·30TB",
+    "기본 15GB는 요금제 용량 안에 포함되는 구조"
+   ]
+  },
+  {
+   "h2": "구글 원 저장공간은 요금제마다 얼마인가요?"
+  },
+  {
+   "table": {
+    "head": [
+     "요금제",
+     "월 요금",
+     "저장공간",
+     "Gemini"
+    ],
+    "rows": [
+     [
+      "무료",
+      "0원",
+      "15GB",
+      "기본"
+     ],
+     [
+      "Basic",
+      "2,400원",
+      "100GB",
+      "없음"
+     ],
+     [
+      "Standard",
+      "3,700원",
+      "200GB",
+      "없음"
+     ],
+     [
+      "AI Plus",
+      "7,500원",
+      "400GB",
+      "2배"
+     ],
+     [
+      "AI Plus(2TB)",
+      "11,900원",
+      "2TB",
+      "2배"
+     ],
+     [
+      "AI Pro",
+      "29,000원",
+      "5TB",
+      "4배"
+     ],
+     [
+      "AI Ultra",
+      "119,000원·300,000원",
+      "20TB·30TB",
+      "Pro의 5배·20배"
+     ]
+    ]
+   }
+  },
+  {
+   "p": "Basic·Standard·Plus 2TB·Pro 가격은 Google One 요금제 페이지와 한국 Google One 소개 페이지, Ultra는 Google AI 요금제 비교표에서 확인했습니다."
+  },
+  {
+   "h2": "기본 15GB는 더해지나요?"
+  },
+  {
+   "p": "더해지지 않습니다. Google One 요금제 페이지는 모든 Google 계정에 최대 15GB가 제공되고, 이 용량이 Google One 요금제의 총 스토리지에 포함된다고 안내합니다. 즉 Pro 5TB는 15GB를 포함한 총량입니다."
+  },
+  {
+   "p": "고객센터도 Google One 멤버십 스토리지가 새 한도가 되며 기존 스토리지에 추가되는 것이 아니라고 설명합니다. 프로모션으로 받은 스토리지만 별도로 유지됩니다."
+  },
+  {
+   "h2": "저장공간 때문에 AI 요금제를 고를 만한가요?"
+  },
+  {
+   "p": "저장공간만 필요하다면 Basic(100GB, 2,400원)이나 Standard(200GB, 3,700원)가 가장 저렴합니다. 다만 400GB 이상이 필요하면 표에서 보이듯 AI Plus부터 선택지가 이어져, 용량과 Gemini가 같이 붙습니다."
+  },
+  {
+   "p": [
+    "Plus 400GB와 2TB는 Gemini 사용량이 같고 저장공간과 Google Meet 프리미엄 영상 통화 기능(2TB만) 정도가 다릅니다. Plus와 Pro의 AI 기능 차이는 ",
+    {
+     "text": "제미나이 Plus와 Pro 차이",
+     "url": "/posts/gemini-plus-vs-pro-difference"
+    },
+    " 글에서 비교했습니다."
+   ]
+  },
+  {
+   "h2": "가족과 저장공간을 나눌 수 있나요?"
+  },
+  {
+   "p": [
+    "가능합니다. 위 요금제 모두 최대 5명과 스토리지를 공유할 수 있다고 표시돼 있습니다. 각 구성원은 개인 15GB를 먼저 쓰고 그다음 공유 공간을 씁니다. 조건은 ",
+    {
+     "text": "제미나이 가족 공유",
+     "url": "/posts/gemini-family-sharing"
+    },
+    " 글에 정리했습니다."
+   ]
+  },
+  {
+   "h2": "요금제를 낮추거나 해지하면 파일은 어떻게 되나요?"
+  },
+  {
+   "p": "파일은 지워지지 않지만, 사용량이 새 한도를 넘으면 Gmail 메일 수신이 막히고 드라이브 업로드와 구글 포토 백업이 멈춥니다. 다운그레이드는 다음 결제 주기부터 적용되니 그 전에 용량을 정리해 두세요."
+  },
+  {
+   "p": "업그레이드는 반대로 결제 후 새 저장공간이 반영되기까지 최대 24시간이 걸릴 수 있다고 안내됩니다."
+  },
+  {
+   "h2": "자주 묻는 질문"
+  },
+  {
+   "h3": "Q. 2TB 요금제에도 제미나이가 들어 있나요?"
+  },
+  {
+   "p": "네. 현재 2TB 요금제는 Google AI Plus(2TB)로 판매되며 Gemini 사용량 2배가 함께 표시됩니다."
+  },
+  {
+   "h3": "Q. 저장공간을 다 써도 Gemini는 되나요?"
+  },
+  {
+   "p": "저장공간 초과와 Gemini 사용량 한도는 별개로 관리됩니다. 다만 Gmail 수신과 드라이브 저장은 막힐 수 있습니다."
+  },
+  {
+   "h3": "Q. 파일 삭제 후 용량이 바로 안 늘어나요."
+  },
+  {
+   "p": "구글은 대량 삭제 후 반영까지 보통 48~72시간이 걸린다고 안내합니다."
+  },
+  {
+   "h2": "결론"
+  },
+  {
+   "p": "구글 원 저장공간은 AI 요금제 안에 포함돼 있어, 400GB 이상이 필요하면 AI Plus부터 고르게 됩니다. 저장공간만 필요하면 Basic·Standard, AI까지 쓸 거면 Plus나 Pro를 고르세요. 먼저 one.google.com '스토리지'에서 현재 사용량을 확인해 보세요."
+  }
+ ],
+ "publishedAt": "2026-12-11T09:35:22.728Z"
+}

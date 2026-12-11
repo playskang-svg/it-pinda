@@ -1,0 +1,189 @@
+{
+ "slug": "claude-iphone-app-payment",
+ "title": "클로드 아이폰 결제: 앱 33,000원 vs 웹 20달러, 바꾸는 방법까지 (2026년 12월)",
+ "metaTitle": "클로드 아이폰 앱 결제 가격과 웹 결제로 바꾸는 법",
+ "summary": "아이폰 앱에서 클로드를 구독하면 Pro 월 33,000원, Max 199,000원, Ultra 449,000원이 App Store로 결제됩니다. 웹 결제(Pro 20달러)가 대체로 낮고, 바꾸려면 앱 구독을 먼저 해지해야 합니다.",
+ "category": "ai",
+ "products": [],
+ "services": [
+  "claude"
+ ],
+ "related": [
+  "claude-pro-price-krw",
+  "claude-cancel-subscription",
+  "claude-vat-tax",
+  "chatgpt-app-vs-web-price"
+ ],
+ "sources": [
+  {
+   "label": "App Store(한국) Claude by Anthropic 앱 내 구입",
+   "url": "https://apps.apple.com/kr/app/claude-by-anthropic/id6473753684"
+  },
+  {
+   "label": "Claude 고객센터: Paid plan billing FAQs",
+   "url": "https://support.claude.com/en/articles/8325618-paid-plan-billing-faqs"
+  },
+  {
+   "label": "Claude 고객센터: Cancel your Pro, Max, or Ultra subscription",
+   "url": "https://support.claude.com/en/articles/8325617-cancel-your-pro-max-or-ultra-subscription"
+  },
+  {
+   "label": "Claude 고객센터: Manage usage credits for paid Claude plans",
+   "url": "https://support.claude.com/en/articles/12429409-manage-usage-credits-for-paid-claude-plans"
+  },
+  {
+   "label": "Claude 고객센터: What is the Max plan?",
+   "url": "https://support.claude.com/en/articles/11049741-what-is-the-max-plan"
+  }
+ ],
+ "body": [
+  {
+   "p": "아이폰 Claude 앱에서 구독하면 2026년 12월 11일 한국 App Store 기준 Pro 월 33,000원, Pro 연간 349,000원, Max 월 199,000원, Ultra 월 449,000원이 Apple 계정으로 결제됩니다. 같은 요금제를 웹에서 카드로 결제하면 Pro 20달러, Max 100달러, Ultra 200달러입니다."
+  },
+  {
+   "quote": [
+    "앱 결제는 원화 고정 가격, 결제·영수증·해지는 App Store에서 관리",
+    "웹 결제는 달러 청구, 카드만 가능, 대체로 원화 부담이 낮음",
+    "앱에서 웹으로 옮기려면 앱 구독 해지 후 만료되면 웹에서 재가입"
+   ]
+  },
+  {
+   "h2": "클로드 아이폰 앱 결제 가격은 얼마인가요?"
+  },
+  {
+   "table": {
+    "head": [
+     "상품(App Store 표기)",
+     "앱 가격",
+     "웹 가격"
+    ],
+    "rows": [
+     [
+      "Claude Pro - Monthly",
+      "33,000원",
+      "20달러"
+     ],
+     [
+      "Claude Pro - Annual",
+      "349,000원",
+      "200달러"
+     ],
+     [
+      "Claude Max - Monthly",
+      "199,000원",
+      "100달러"
+     ],
+     [
+      "Claude Ultra - Monthly",
+      "449,000원",
+      "200달러"
+     ],
+     [
+      "Usage Credits (20)",
+      "33,000원",
+      "웹에서 금액 선택"
+     ],
+     [
+      "Usage Credits (100)",
+      "149,000원",
+      "웹에서 금액 선택"
+     ]
+    ]
+   }
+  },
+  {
+   "p": "앱 가격은 한국 App Store Claude 앱 페이지의 \"앱 내 구입\" 목록에서, 웹 가격은 claude.com/pricing에서 읽은 값입니다. 사용량 크레딧은 앱에서 50개 77,000원, 250개 349,000원 상품도 보였습니다."
+  },
+  {
+   "h2": "앱 결제와 웹 결제는 무엇이 다른가요?"
+  },
+  {
+   "p": "고객센터는 iOS나 안드로이드 앱으로 구독하면 결제를 App Store나 Google Play가 처리하고, 결제수단과 영수증도 앱 마켓 계정에서 관리한다고 안내합니다. 그래서 claude.ai 웹의 결제 화면에서는 앱 구독의 카드를 바꾸거나 해지할 수 없습니다."
+  },
+  {
+   "ul": [
+    [
+     "앱 결제: ",
+     {
+      "b": "원화 고정"
+     },
+     " 금액, Apple 결제수단(카드, 통신사 결제 등 App Store가 정한 방법)"
+    ],
+    [
+     "웹 결제: ",
+     {
+      "b": "달러 청구"
+     },
+     ", 신용카드·체크카드만 가능, 환율과 해외 수수료 영향"
+    ],
+    [
+     "사용량 크레딧: 앱에서도 구매와 지출 한도 설정 가능, 자동 충전은 웹에서만"
+    ]
+   ]
+  },
+  {
+   "p": "금액만 보면 Pro 기준으로 웹 20달러가 환율 1,400원대라도 2만 원대 후반이어서 앱 33,000원보다 낮은 편입니다. 세금이 결제 단계에서 더해지는지 여부는 웹 결제 화면에서 확인해야 합니다."
+  },
+  {
+   "h2": "아이폰 앱 구독을 웹 결제로 바꾸는 방법은?"
+  },
+  {
+   "ol": [
+    "아이폰 Claude 앱에서 사이드 메뉴 > 톱니바퀴 또는 이니셜 > 결제 > 구독 관리로 이동",
+    "앱 구독 해지(앱을 지웠다면 아이폰 설정 > 내 이름 > 구독)",
+    "남은 기간이 끝날 때까지 유료 기능 사용",
+    "만료된 뒤 웹 브라우저에서 claude.ai 로그인, 같은 계정으로 요금제 선택 후 카드 결제"
+   ]
+  },
+  {
+   "p": "두 경로에서 동시에 구독하면 이중 결제가 될 수 있으니, 앱 구독이 끝난 것을 확인한 뒤 웹에서 결제하는 순서를 지키세요. 해지는 다음 결제일 24시간 전까지 해야 다음 달 요금이 나가지 않습니다."
+  },
+  {
+   "h2": "앱으로 결제했을 때 업그레이드는 어떻게 계산되나요?"
+  },
+  {
+   "p": "고객센터의 Max 안내에는 Google Play로 구독한 경우 상위 요금제로 올릴 때 새 요금제 전액이 청구되고, 이전 요금제의 남은 가치는 새 요금제 이용일로 바뀐다고 적혀 있습니다. 웹 결제는 남은 기간을 일할 계산해 청구합니다."
+  },
+  {
+   "p": [
+    [
+     "연간 Pro에서 Max나 Ultra로 올릴 때 남은 금액을 크레딧으로 돌려받으려면 청구지 주소가 같아야 하는 조건도 있습니다. 결제 경로를 정리해 두면 이런 계산이 단순해집니다. 챗GPT도 앱과 웹 가격이 다르니 ",
+     {
+      "text": "챗GPT 앱 vs 웹 가격",
+      "url": "/posts/chatgpt-app-vs-web-price"
+     },
+     "과 비교해 보세요."
+    ]
+   ]
+  },
+  {
+   "h2": "자주 묻는 질문"
+  },
+  {
+   "h3": "Q. 아이폰 앱에서 원화로 결제하면 해외 결제 수수료가 붙나요?"
+  },
+  {
+   "p": "A. App Store 원화 결제는 Apple이 처리합니다. 수수료 여부는 등록한 결제수단에 따라 다르니 카드사에 확인하세요."
+  },
+  {
+   "h3": "Q. 앱으로 결제했는데 웹에서도 유료로 쓰나요?"
+  },
+  {
+   "p": "A. 같은 계정으로 로그인하면 웹과 데스크톱에서도 유료 요금제를 씁니다. 결제 관리만 App Store에서 합니다."
+  },
+  {
+   "h3": "Q. 앱 결제 영수증은 어디서 보나요?"
+  },
+  {
+   "p": "A. App Store 구입 내역에서 확인합니다. claude.ai 웹의 인보이스 목록은 웹 결제 구독용입니다."
+  },
+  {
+   "h2": "결론"
+  },
+  {
+   "p": "클로드 아이폰 앱 결제는 Pro 33,000원처럼 원화로 고정돼 편하지만 웹 결제보다 비싼 편입니다. 장기간 쓸 계획이라면 앱 구독을 해지하고 만료 후 웹에서 다시 결제하세요."
+  }
+ ],
+ "verifiedAt": "2026-12-11",
+ "publishedAt": "2027-01-09T08:58:00.000Z"
+}

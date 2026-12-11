@@ -1,0 +1,167 @@
+{
+ "slug": "google-genie-4-ultra-2026-11",
+ "title": "구글 지니 4(Genie 4) 공개(2026년 11월 18일): 구글 AI 울트라 구독자만, 프로는 대기 명단",
+ "metaTitle": "Genie 4 출시, 구글 AI 울트라 혜택과 프로 대기 명단",
+ "summary": "구글은 2026년 11월 18일 실시간 세계 생성 모델 Genie 4를 새 Project Genie에 넣어 자격 있는 Google AI Ultra 구독자에게 열었습니다. Google AI Pro 구독자는 같은 페이지에서 대기 명단에 등록할 수 있고, 개발자는 Gemini API로 씁니다.",
+ "category": "news",
+ "products": [
+  "google-ai-ultra"
+ ],
+ "services": [
+  "google-ai"
+ ],
+ "related": [
+  "google-ai-ultra-price-5x-20x",
+  "google-ai-ultra-cheaper-ways",
+  "gemini-4-carbon-release-2026-11",
+  "google-ai-ultra-coding-agents-2026-12"
+ ],
+ "sources": [
+  {
+   "label": "Google 블로그: Genie 4 is now available (2026년 11월 18일)",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/"
+  },
+  {
+   "label": "Google DeepMind: Genie 4 모델 카드",
+   "url": "https://deepmind.google/models/model-cards/genie-4/"
+  },
+  {
+   "label": "Google 블로그: 2026년 11월 AI 발표 모음",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026"
+  },
+  {
+   "label": "Gemini 구독 요금제(대한민국)",
+   "url": "https://gemini.google/kr/subscriptions?hl=ko"
+  }
+ ],
+ "verifiedAt": "2026-12-11",
+ "body": [
+  {
+   "p": "Genie 4로 걸어 다닐 수 있는 3D 세계를 만들어 보려면 지금은 Google AI Ultra 구독이 필요합니다. 구글은 2026년 11월 18일 새 Project Genie를 자격 있는 Ultra 구독자에게 열었고, Google AI Pro 구독자는 같은 페이지에서 대기 명단에만 등록할 수 있습니다."
+  },
+  {
+   "quote": [
+    "11월 18일 Genie 4 공개, 새 Project Genie는 Ultra 구독자 대상",
+    "Pro는 대기 명단 등록, 개발자는 Gemini API·AI Studio",
+    "Ultra 월 119,000원부터, 요금 변동 없음"
+   ]
+  },
+  {
+   "h2": "구글 지니 4는 무엇을 하는 모델인가요?"
+  },
+  {
+   "p": "Genie 4는 글이나 이미지로 설명한 세계를 실시간으로 만들어 그 안을 돌아다니게 해 주는 '세계 모델'입니다. 탐험하는 도중에 새 문장을 입력하면 날씨를 바꾸거나 캐릭터를 넣는 식으로 환경이 바로 바뀝니다."
+  },
+  {
+   "p": "이번 버전부터 장면에 맞춰 바뀌는 소리도 실시간으로 붙습니다. 주변 소리부터 캐릭터 대사까지 함께 나온다고 구글은 설명합니다."
+  },
+  {
+   "p": "갤러리에는 개인 사진을 탐험 가능한 공간으로 바꾸는 예제, 개미 시점으로 개미집을 돌아다니는 예제, 고딕 저택을 방마다 탐험하는 추리 예제 등이 올라와 있습니다. 직접 만들지 않고 둘러보기만 해도 기능을 가늠해 볼 수 있습니다."
+  },
+  {
+   "h2": "Project Genie에서 함께 바뀐 것은 무엇인가요?"
+  },
+  {
+   "ul": [
+    "Genie 3 업그레이드: 한 번에 탐험 시간 60초에서 최대 3분으로, 여러 세계 이어 붙이기",
+    "360도 파노라마 사진으로 세계 만들기",
+    "Project Genie 에이전트: 대화로 세계의 분위기와 배경 음악까지 설계",
+    "커뮤니티 갤러리: 다른 사람이 만든 세계 탐험·리믹스·공개"
+   ]
+  },
+  {
+   "p": "만든 영상과 소리에는 모두 SynthID 워터마크가 들어갑니다. 구글은 Genie 3와 4가 아직 연구 단계 기술이라 카메라 지연, 복잡한 물리, 오래 유지되는 장면 같은 한계가 남아 있다고 밝혔습니다."
+  },
+  {
+   "h2": "요금제별로 누가 쓸 수 있나요?"
+  },
+  {
+   "table": {
+    "head": [
+     "구분",
+     "Genie 4 이용",
+     "월 요금(한국)"
+    ],
+    "rows": [
+     [
+      "무료·Google AI Plus",
+      "Project Genie 대상 아님",
+      "0원·7,500원"
+     ],
+     [
+      "Google AI Pro",
+      "대기 명단 등록",
+      "공식 페이지 확인"
+     ],
+     [
+      "Google AI Ultra",
+      "자격 있는 구독자 이용",
+      "119,000원부터"
+     ],
+     [
+      "개발자",
+      "Gemini API·AI Studio",
+      "API 요금"
+     ]
+    ]
+   }
+  },
+  {
+   "p": "한국 요금은 2026년 12월 11일 구글 한국 요금제 페이지 기준입니다. 발표문은 '자격 있는' Ultra 구독자라고만 적어 지역이나 나이 같은 세부 조건은 Project Genie 페이지에서 확인해야 합니다. 개발자용은 720p, 초당 24프레임의 연속 세계를 만든다고 안내합니다."
+  },
+  {
+   "h2": "그래서 Genie 4 때문에 울트라로 올릴 만한가요?"
+  },
+  {
+   "p": "Genie 4는 아직 실험적인 기능이라 이것 하나만 보고 Ultra로 올리기에는 부담이 큽니다. Ultra는 Gemini 4 Carbon, 높은 사용 한도, 12월 시작된 외부 코딩 도구 시범처럼 여러 혜택을 함께 쓰는 사람에게 맞는 요금제입니다."
+  },
+  {
+   "p": [
+    "Pro 구독자라면 대기 명단에 먼저 등록해 두고 일반 공개를 기다리는 방법이 있습니다. Ultra 두 단계 차이는 ",
+    {
+     "text": "구글 AI 울트라 5배·20배 비교",
+     "url": "/posts/google-ai-ultra-price-5x-20x"
+    },
+    ", 다른 Ultra 소식은 ",
+    {
+     "text": "Gemini 4 Carbon",
+     "url": "/posts/gemini-4-carbon-release-2026-11"
+    },
+    "과 ",
+    {
+     "text": "울트라 외부 코딩 에이전트 시범",
+     "url": "/posts/google-ai-ultra-coding-agents-2026-12"
+    },
+    "에서 볼 수 있습니다."
+   ]
+  },
+  {
+   "h2": "자주 묻는 질문"
+  },
+  {
+   "h3": "Q. Google AI Pro로는 Genie 4를 못 쓰나요?"
+  },
+  {
+   "p": "A. 11월 18일 발표 기준 Pro 구독자는 Project Genie 페이지에서 대기 명단에 등록할 수 있습니다."
+  },
+  {
+   "h3": "Q. Genie 3도 쓸 수 있나요?"
+  },
+  {
+   "p": "A. 네. Project Genie의 모델 선택 메뉴에 Genie 3가 남아 있고, 더 긴 탐험이나 파노라마 기반 세계에 쓰도록 안내합니다."
+  },
+  {
+   "h3": "Q. 앱에서 쓰나요, 브라우저에서 쓰나요?"
+  },
+  {
+   "p": "A. 구글은 브라우저에서 세계를 만들고 들어가 볼 수 있다고 설명합니다. labs.google/projectgenie 에서 시작합니다."
+  },
+  {
+   "h2": "결론"
+  },
+  {
+   "p": "2026년 11월 18일 나온 Genie 4는 구독료 변경 없이 Ultra 구독자에게 먼저 열린 실험 기능입니다. Pro 구독자라면 지금 Project Genie 페이지에서 대기 명단에 등록해 두세요."
+  }
+ ],
+ "publishedAt": "2027-01-06T06:16:00.000Z"
+}
