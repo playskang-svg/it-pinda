@@ -154,7 +154,7 @@ for (const file of files) {
     _status: 'published',
   }
   const existing = await findOne('posts', { slug: { equals: post.slug } })
-  const doc = existing
+  const doc: any = existing
     ? await payload.update({ collection: 'posts', id: existing.id, data, depth: 0 } as any)
     : await payload.create({ collection: 'posts', data, depth: 0 } as any)
   saved[post.slug] = { id: doc.id, related: post.related ?? [] }
