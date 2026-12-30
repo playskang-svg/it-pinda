@@ -5,10 +5,10 @@
  "summary": "오주소프트 건축도면 자동설계는 바닥면적과 층수를 넣으면 2026년 정부고시 표준품셈 기준 42개 공정 공사비를 계산하는 웹 도구입니다. 첫 화면 샘플과 무료 체험 1회는 회원가입 없이 무료이고, 맞춤 계산 이용권은 10,000원, 엑셀(.xlsx·14시트)은 50,000원입니다. 핀다구독 전용 링크나 할인코드 PINDA24로 첫 결제를 20% 할인받습니다(2027년 3월 31일까지).",
  "category": "ai",
  "related": [
-  "ai-subscription-office-workers",
-  "ai-ppt-maker-recommendation",
   "ai-subscription-budget-under-10000",
-  "ai-subscription-recommendation-by-purpose"
+  "ai-subscription-budget-30000",
+  "ai-ppt-maker-recommendation",
+  "ai-subscription-annual-vs-monthly"
  ],
  "sources": [
   {
