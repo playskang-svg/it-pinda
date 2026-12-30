@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 
 import { DealList } from '@/components/DealList'
 import { Breadcrumbs } from '@/components/Breadcrumbs'
@@ -31,6 +32,18 @@ export default async function DealsPage() {
         <div className="frame">
           <DealList deals={deals} from="deals" />
           <ShareBar card title={title} url={`${SITE_URL}/deals`} />
+        </div>
+      </section>
+      <section className="section">
+        <div className="frame">
+          <h2>할인 상세 안내</h2>
+          <Link className="link-card" href="/posts/ojust-blueprint-auto-design">
+            <span>
+              <strong>건축도면 자동설계 오주소프트: 42개 공정 공사비 견적과 핀다구독 20% 할인(PINDA24)</strong>
+              평수만 넣으면 2026년 표준품셈 기준 42개 공정 공사비를 계산합니다. 첫 화면 샘플과 무료 체험 1회는
+              무료, 핀다구독 전용 링크·할인코드 PINDA24로 첫 결제 20% 할인(2027년 3월 31일까지).
+            </span>
+          </Link>
         </div>
       </section>
     </>
